@@ -1,27 +1,632 @@
 {
-  "generatedAt": "2026-12-08T20:09:50.263Z",
+  "generatedAt": "2026-12-09T05:24:25.526Z",
   "totalSources": 200,
-  "okSources": 132,
-  "koSources": 68,
-  "totalArticles": 2193,
+  "okSources": 128,
+  "koSources": 72,
+  "totalArticles": 2217,
   "themeCounts": {
-    "democratie": 1359,
-    "economie": 178,
-    "sante": 45,
-    "education": 73,
-    "luttes-sociales": 607,
+    "international": 395,
+    "democratie": 1373,
+    "feminisme": 51,
+    "economie": 181,
+    "education": 75,
     "climat-environnement": 58,
-    "justice": 188,
-    "international": 386,
-    "corruption": 191,
-    "tech-numerique": 61,
-    "feminisme": 49,
-    "auto-defense": 98,
-    "transparence": 44,
-    "immigration": 51,
-    "culture": 49
+    "culture": 49,
+    "luttes-sociales": 611,
+    "justice": 191,
+    "corruption": 195,
+    "sante": 46,
+    "tech-numerique": 60,
+    "immigration": 52,
+    "auto-defense": 100,
+    "transparence": 44
   },
   "articles": [
+    {
+      "title": "« Les hommes font les guerres, les femmes les subissent » : Jocelyne Adriant-Mebtoul veut mettre les femmes à la table des négociations",
+      "link": "https://www.ouest-france.fr/monde/organismes-internationaux/onu/les-hommes-font-les-guerres-les-femmes-les-subissent-jocelyne-adriant-mebtoul-veut-mettre-les-femmes-a-la-table-des-negociations-5fa52f66-ecd0-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&amp;utm_medium=fluxrss&amp;utm_campaign=banquedecontenu",
+      "description": "Experte des droits des femmes, Jocelyne Adriant-Mebtoul dénonce le virilisme des dirigeants et l’absence des femmes dans les négociations de paix. Elle appelle à une diplomatie féministe, basée sur l’égalité et l’écoute.",
+      "pubDate": 1796792424000,
+      "sourceId": "ouest-france",
+      "source": "Ouest-France",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "centre",
+      "themes": [
+        "international",
+        "democratie",
+        "feminisme"
+      ]
+    },
+    {
+      "title": "Émancipation sociale, besoins sociaux et droits des animaux",
+      "link": "https://www.contretemps.eu/emancipation-sociale-besoins-sociaux-et-droits-des-animaux/",
+      "description": "Dans un article précédent, Niel Laurent expliquait que le dépassement du capitalisme (et de toute société de classe) était nécessaire pour quiconque voulait défendre les intérêts des animaux. Il approfondit ici ses analyses, à partir d’une réflexion sur les besoins, humains et an",
+      "pubDate": 1796792400000,
+      "sourceId": "contretemps",
+      "source": "Contretemps",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "gauche-radicale",
+      "themes": [
+        "democratie",
+        "economie",
+        "education"
+      ]
+    },
+    {
+      "title": "Changer l’eau des fleurs, Le Chat chapeauté, Mariage au goût d’orange, Wildwood la prophétie de la forêt, Nina Roza, Barça Zou, Hot Spot : la sélection cinéma hebdo",
+      "link": "https://www.breizh-info.com/2026/12/09/266084/changer-leau-des-fleurs-le-chat-chapeaute-mariage-au-gout-dorange-wildwood-la-prophetie-de-la-foret-nina-roza-barca-zou-hot-spot-la-selection-cinema-hebdo/",
+      "description": "Changer l’eau des fleurs, Le Chat chapeauté, Mariage au goût d’orange, Wildwood la prophétie de la forêt, Nina Roza, Barça Zou, Hot Spot : voici la sélection cinéma hebdo Changer l’eau des fleurs, de Jean-Pierre Jeunet C’est l’événement de la semaine. Le roman de Valérie Perrin, ",
+      "pubDate": 1796791545000,
+      "sourceId": "breizhinfo",
+      "source": "Breizh-Info",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "extreme-droite",
+      "themes": [
+        "climat-environnement",
+        "culture",
+        "democratie"
+      ]
+    },
+    {
+      "title": "Aux Etats-Unis, la démocrate Alexandria Ocasio-Cortez renonce à l’élection présidentielle et vise le Sénat",
+      "link": "https://www.lemonde.fr/international/article/2026/12/09/aux-etats-unis-la-democrate-alexandria-ocasio-cortez-renonce-a-l-election-presidentielle-et-vise-le-senat_6819725_3210.html",
+      "description": "La figure de l’aile gauche du Parti démocrate a annoncé, mardi 8 décembre, vouloir postuler à la succession du sénateur Chuck Schumer en 2028. Sa décision sonne le départ de la course aux primaires : des candidats pourraient se déclarer dès janvier.",
+      "pubDate": 1796791167000,
+      "sourceId": "lemonde",
+      "source": "Le Monde",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "centre-gauche",
+      "themes": [
+        "democratie"
+      ]
+    },
+    {
+      "title": "«Trouver un endroit pour stabiliser la vie» : de hangar en gymnase, la nouvelle carte de l’hébergement d’urgence à Paris",
+      "link": "https://www.liberation.fr/societe/logement/trouver-un-endroit-pour-stabiliser-la-vie-de-hangar-en-gymnase-la-nouvelle-carte-de-lhebergement-durgence-a-paris-20261209_7CXUTQ2ZGNGTBIW3QIYAMWLPAU/",
+      "description": "Evacuation des campements sous la ligne 2, création de 2 400 places supplémentaires… La mairie ouvre depuis quelques mois des sites dans toute la capitale pour juguler le sans-abrisme.",
+      "pubDate": 1796789100000,
+      "sourceId": "liberation",
+      "source": "Libération",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "gauche",
+      "themes": [
+        "luttes-sociales"
+      ]
+    },
+    {
+      "title": "Non, les cadres ne travaillent pas moins pour valider leurs trimestres de retraite",
+      "link": "https://www.alternatives-economiques.fr/non-les-cadres-ne-travaillent-pas-moins-pour-valider-leurs-trimestres-de-retraite_09-12-2026",
+      "description": "Selon le Rassemblement national, les règles de validation des trimestres permettent aux cadres de les valider « plus vite » que les employés. Vrai en théorie, très caricatural en pratique.",
+      "pubDate": 1796788800000,
+      "sourceId": "alt-eco",
+      "source": "Alternatives Économiques",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "gauche",
+      "themes": [
+        "luttes-sociales"
+      ]
+    },
+    {
+      "title": "Guinée: l'ancien ministre de la Défense Mohamed Diané libéré après plus de quatre ans de prison",
+      "link": "https://www.rfi.fr/fr/afrique/20261209-guin%C3%A9e-l-ancien-ministre-de-la-d%C3%A9fense-mohamed-dian%C3%A9-lib%C3%A9r%C3%A9-apr%C3%A8s-plus-de-quatre-ans-de-prison",
+      "description": "En Guinée, l'ancien ministre de la Défense Mohamed Diané a recouvré la liberté après plus de quatre ans de détention. Condamné en octobre dernier à quatre ans et huit mois de prison pour enrichissement illicite et blanchiment de capitaux, il a bénéficié de sa remise en liberté.",
+      "pubDate": 1796787034000,
+      "sourceId": "rfi",
+      "source": "RFI",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "justice",
+        "corruption"
+      ]
+    },
+    {
+      "title": "Madagascar: l'ancien président Andry Rajoelina visé pas un nouveau mandat d'arrêt international",
+      "link": "https://www.rfi.fr/fr/afrique/20261209-madagascar-l-ancien-pr%C3%A9sident-andry-rajoelina-vis%C3%A9-pas-un-nouveau-mandat-d-arr%C3%AAt-international",
+      "description": "À Madagascar, le Pôle anti-corruption d’Antananarivo a annoncé mardi 8 décembre avoir requis de nouveaux mandats d’arrêt internationaux contre quatre dignitaires du régime déchu, dont l’ancien président Andry Rajoelina et l’ancien Premier ministre Christian Ntsay.",
+      "pubDate": 1796786996000,
+      "sourceId": "rfi",
+      "source": "RFI",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "international",
+        "corruption"
+      ]
+    },
+    {
+      "title": "Labor in strong position in NSW Newspoll owing to optional preferential voting",
+      "link": "https://theconversation.com/labor-in-strong-position-in-nsw-newspoll-owing-to-optional-preferential-voting-298583",
+      "description": "The split of the vote on the right of the political spectrum is proving beneficial to the incumbent Labor government.",
+      "pubDate": 1796785298000,
+      "sourceId": "theconversation",
+      "source": "The Conversation",
+      "pays": "INT",
+      "langue": "en",
+      "bord": "neutre",
+      "themes": [
+        "democratie"
+      ]
+    },
+    {
+      "title": "Tusk targets Poland’s ‘veto machine’ president ahead of 2027 election",
+      "link": "https://www.politico.eu/article/tusk-targets-poland-veto-machine-president-nawrocki-ahead-2027-election/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+      "description": "The pro-EU prime minister is seeking build campaign momentum by attacking the nationalist president’s prolific use of vetoes.",
+      "pubDate": 1796785200000,
+      "sourceId": "politico-eu",
+      "source": "Politico Europe",
+      "pays": "INT",
+      "langue": "en",
+      "bord": "centre",
+      "themes": [
+        "democratie"
+      ]
+    },
+    {
+      "title": "Budget 2027 : Tout savoir sur le 49.3, l’arme constitutionnelle dégainée par Lecornu",
+      "link": "https://www.20minutes.fr/politique/assemblee_nationale/4268786-20261209-budget-2027-tout-savoir-49-3-arme-constitutionnelle-degainee-lecornu?at_medium=display&amp;at_campaign=149",
+      "description": "Sébastien Lecornu a engagé mardi la responsabilité du gouvernement sur le budget de la Sécurité sociale. Entre records et risques, « 20 Minutes » vous dit tout sur le 49.3",
+      "pubDate": 1796784089000,
+      "sourceId": "20minutes",
+      "source": "20 Minutes",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "centre",
+      "themes": [
+        "economie",
+        "democratie",
+        "sante"
+      ]
+    },
+    {
+      "title": "Etats-Unis : 40 ans après son entrée au Congrès, la démocrate Nancy Pelosi fait ses adieux",
+      "link": "https://www.20minutes.fr/monde/etats-unis/4268785-20261209-etats-unis-40-ans-apres-entree-congres-democrate-nancy-pelosi-fait-adieux?at_medium=display&amp;at_campaign=149",
+      "description": "Après près de quarante ans au Congrès américain, Nancy Pelosi a prononcé son discours d’adieu mardi. La députée démocrate de San Francisco quittera ses fonctions début janvier",
+      "pubDate": 1796781753000,
+      "sourceId": "20minutes",
+      "source": "20 Minutes",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "centre",
+      "themes": [
+        "democratie",
+        "international"
+      ]
+    },
+    {
+      "title": "Nouvelle-Zélande : la Haute Cour invalide le plan climatique du gouvernement qu’elle juge « insuffisant »",
+      "link": "https://www.ouest-france.fr/monde/nouvelle-zelande/nouvelle-zelande-la-haute-cour-invalide-le-plan-climatique-du-gouvernement-quelle-juge-insuffisant-08c5bfda-f36f-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&amp;utm_medium=fluxrss&amp;utm_campaign=banquedecontenu",
+      "description": "La Haute Cour de Nouvelle-Zélande a invalidé mercredi 9 décembre le plan du gouvernement conservateur pour réduire les émissions de gaz à effet de serre. Dans son jugement, elle estime que la proposition est « insuffisante », alors que le pays risque de ne pas atteindre ses objec",
+      "pubDate": 1796780191000,
+      "sourceId": "ouest-france",
+      "source": "Ouest-France",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "centre",
+      "themes": [
+        "democratie",
+        "justice"
+      ]
+    },
+    {
+      "title": "Israël : Netanyahou appelle à manifester mercredi soir contre le futur gouvernement Eisenkot",
+      "link": "https://www.20minutes.fr/monde/israel/4268769-20261209-israel-netanyahou-appelle-manifester-mercredi-soir-contre-futur-gouvernement-eisenkot?at_medium=display&amp;at_campaign=149",
+      "description": "Le Premier ministre sortant veut exacerber les divisions dans le camp de son rival Gadi Eisenkot pour l’empêcher d’obtenir la confiance de la Knesset pour diriger Israël",
+      "pubDate": 1796776701000,
+      "sourceId": "20minutes",
+      "source": "20 Minutes",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "centre",
+      "themes": [
+        "international",
+        "democratie"
+      ]
+    },
+    {
+      "title": "Le patron d’Anthropic accueille favorablement les projets californiens de régulation de l’IA",
+      "link": "https://www.ledevoir.com/economie/techno/1031237/patron-anthropic-accueille-favorablement-projets-californiens-regulation-ia",
+      "description": "Cet accueil tranche avec la ligne du gouvernement Trump, qui rejette toute régulation de l’IA.",
+      "pubDate": 1796774616000,
+      "sourceId": "ledevoir",
+      "source": "Le Devoir",
+      "pays": "INT",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "tech-numerique",
+        "democratie",
+        "immigration"
+      ]
+    },
+    {
+      "title": "Etats-Unis : Des centaines de milliers de fonctionnaires sous la menace d’un nouveau « shutdown »",
+      "link": "https://www.20minutes.fr/monde/etats-unis/4268767-20261209-etats-unis-centaines-milliers-fonctionnaires-sous-menace-nouveau-shutdown?at_medium=display&amp;at_campaign=149",
+      "description": "Les Etats-Unis risquent un nouveau « shutdown » dès samedi. Sans accord budgétaire au Congrès, des centaines de milliers de fonctionnaires fédéraux pourraient être placés au chômage technique",
+      "pubDate": 1796774164000,
+      "sourceId": "20minutes",
+      "source": "20 Minutes",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "centre",
+      "themes": [
+        "luttes-sociales",
+        "economie",
+        "international"
+      ]
+    },
+    {
+      "title": "Israël : Nétanyahou appelle à manifester contre Eisenkot",
+      "link": "https://ici.radio-canada.ca/article/info/2305909/israel-eisenkot-gouvernement-netanyahou",
+      "description": "M. Eisenkot persiste à former un gouvernement minoritaire malgré la division au sein de son camp.",
+      "pubDate": 1796774159000,
+      "sourceId": "radio-canada",
+      "source": "Radio-Canada",
+      "pays": "INT",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "democratie",
+        "international"
+      ]
+    },
+    {
+      "title": "Face aux menaces sécuritaires, l'Autriche vote sur un allongement du service militaire",
+      "link": "https://information.tv5monde.com/international/face-aux-menaces-securitaires-lautriche-vote-sur-un-allongement-du-service-militaire-2848351",
+      "description": "<p>Par AFP Par Femke COLBORNE © 2026 AFP</p> <img src=\"https://information.tv5monde.com/sites/tv5-info/files/styles/rss/public/2026-12/field_media_image-3075658-da1a7ff0bf65090d687de60c3e8816ec129c637c.jpg?h=91bf8410\" width=\"752\" height=\"423\" alt=\"Le 13e bataillon d'infanterie mé",
+      "pubDate": 1796773233000,
+      "sourceId": "tv5monde",
+      "source": "TV5MONDE Info",
+      "pays": "INT",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "democratie",
+        "international"
+      ]
+    },
+    {
+      "title": "Israël: deux rabbins nonagénaires tiennent la clé du futur gouvernement Eisenkot",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261208-isra%C3%ABl-deux-rabbins-nonag%C3%A9naires-tiennent-la-cl%C3%A9-du-futur-gouvernement-eisenkot",
+      "description": "Gadi Eisenkot accélère les négociations avec une partie des ultra-orthodoxes pour pouvoir soumettre rapidement un gouvernement au vote de la Knesset. Au cœur des tractations : l'exemption du service militaire pour les étudiants en religion. Le dernier mot revient à deux rabbins d",
+      "pubDate": 1796772678000,
+      "sourceId": "rfi",
+      "source": "RFI",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "democratie"
+      ]
+    },
+    {
+      "title": "Mariage : la fin du devoir conjugal ?",
+      "link": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261208-mariage-la-fin-du-devoir-conjugal",
+      "description": "Le 26 novembre dernier, députés et sénateurs se sont accordés sur un texte de compromis en commission mixte paritaire sur le devoir conjugal. Ils doivent désormais définitivement voter le texte. L'examen à l'Assemblée nationale est prévu ce mercredi 9 décembre. Le texte va modifi",
+      "pubDate": 1796772267000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "democratie"
+      ]
+    },
+    {
+      "title": "Moyen-Orient en direct : affrontements à Beyrouth, avant une grève générale du Hezbollah",
+      "link": "https://www.france24.com/fr/moyen-orient/20261208-moyen-orient-en-direct-colere-hezbollah-rue-liban-paralysie-greve-generale-arabie-saoudite-yemen-houthis-iran-israel",
+      "description": "Les partisans du Hezbollah sont appelés à faire une grève générale et à manifester mercredi à travers le Liban, après que le président libanais eut promis de poursuivre la procédure judiciaire concernant des explosifs saisis. Mardi soir, certains ont brûlé des pneus et affronté l",
+      "pubDate": 1796772129000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "luttes-sociales",
+        "international"
+      ]
+    },
+    {
+      "title": "Een wet tegen het verheerlijken van terrorisme deugt niet",
+      "link": "https://www.standaard.be/opinies/een-wet-tegen-het-verheerlijken-van-terrorisme-deugt-niet/165718063.html",
+      "description": "Een democratie moet zich weerbaar opstellen tegen haat en geweld, maar ze kan daardoor ook zelf illiberale trekken krijgen, schrijft Patrick Loobuyck. Frankrijk flirt met de grens, ook bij ons zijn er problemen.",
+      "pubDate": 1796770740000,
+      "sourceId": "de-standaard",
+      "source": "De Standaard",
+      "pays": "BE",
+      "langue": "nl",
+      "bord": "centre-droite",
+      "themes": [
+        "democratie"
+      ]
+    },
+    {
+      "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+      "description": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.",
+      "pubDate": 1796770609000,
+      "sourceId": "npr",
+      "source": "NPR",
+      "pays": "INT",
+      "langue": "en",
+      "bord": "centre-gauche",
+      "themes": [
+        "democratie"
+      ]
+    },
+    {
+      "title": "Vance said it's 'important' to have a government 'committed to fraud.' Here's the context",
+      "link": "https://www.snopes.com/fact-check/vance-government-fraud/",
+      "description": "The vice president was speaking about the administration’s commitment to combating fraud.",
+      "pubDate": 1796768700000,
+      "sourceId": "snopes",
+      "source": "Snopes",
+      "pays": "INT",
+      "langue": "en",
+      "bord": "neutre",
+      "themes": [
+        "auto-defense"
+      ]
+    },
+    {
+      "title": "Des milliers de personnes manifestent contre C-39 en marge du sommet de l’APN à Ottawa",
+      "link": "https://ici.radio-canada.ca/article/autochtones/2305637/manifestation-sommet-chefs-premieres-nations-c-39",
+      "description": "Les chefs de l'APN ont suspendu leurs travaux une partie de la journée pour se joindre à la manifestation.",
+      "pubDate": 1796767810000,
+      "sourceId": "radio-canada",
+      "source": "Radio-Canada",
+      "pays": "INT",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "luttes-sociales"
+      ]
+    },
+    {
+      "title": "Liban : le Hezbollah se distancie d’un appel à la grève générale",
+      "link": "https://ici.radio-canada.ca/article/info/2305962/liban-hezbollah-appel-greve-manifestations-partisans",
+      "description": "Les partisans du Hezbollah manifestent quotidiennement depuis le 1 er décembre.",
+      "pubDate": 1796767424000,
+      "sourceId": "radio-canada",
+      "source": "Radio-Canada",
+      "pays": "INT",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "luttes-sociales"
+      ]
+    },
+    {
+      "title": "« Une bouffée d’oxygène pour les clubs » : pour 300 millions d’euros par saison, BeIN Sports s’offre les droits TV de la Ligue 1",
+      "link": "https://www.lemonde.fr/sport/article/2026/12/08/une-bouffee-d-oxygene-pour-les-clubs-pour-300-millions-d-euros-par-saison-bein-sports-s-offre-les-droits-tv-de-la-ligue-1_6819557_3242.html",
+      "description": "La Ligue de football professionnel a rejeté, mardi, la proposition de Disney +. Le dénouement de l’appel d’offres pour la période 2027-2032 soulage financièrement les clubs, mais le prix du championnat de France atteint son plus bas niveau depuis 2004.",
+      "pubDate": 1796766951000,
+      "sourceId": "lemonde",
+      "source": "Le Monde",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "centre-gauche",
+      "themes": [
+        "democratie"
+      ]
+    },
+    {
+      "title": "Lawrence David conteste une nouvelle loi du Québec au nom de la Constitution",
+      "link": "https://ici.radio-canada.ca/article/info/2305889/lawrence-david-contestation-lieutenante-gouverneure",
+      "description": "Le professeur reproche aux élus d'avoir empêché la lieutenante-gouverneure de lire son discours d'ouverture.",
+      "pubDate": 1796766603000,
+      "sourceId": "radio-canada",
+      "source": "Radio-Canada",
+      "pays": "INT",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "democratie",
+        "education"
+      ]
+    },
+    {
+      "title": "Allemagne : pour son nouveau gouvernement d’extrême droite en Saxe-Anhalt, le dirigeant de l’AfD, Ulrich Siegmund, choisit exclusivement des hommes",
+      "link": "https://www.lemonde.fr/international/article/2026/12/08/allemagne-pour-son-nouveau-gouvernement-d-extreme-droite-en-saxe-anhalt-le-dirigeant-de-l-afd-ulrich-siegmund-choisit-exclusivement-des-hommes_6819556_3210.html",
+      "description": "Parmi les entrants dans l’exécutif régional, des figures clés du parti, des transfuges de la CDU et d’anciens membres d’une organisation néonazie déterminés à appliquer le programme de l’AfD.",
+      "pubDate": 1796766568000,
+      "sourceId": "lemonde",
+      "source": "Le Monde",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "centre-gauche",
+      "themes": [
+        "democratie"
+      ]
+    },
+    {
+      "title": "Did Trump post about 'upcoming' midterm elections in December?",
+      "link": "https://www.snopes.com/fact-check/trump-december-midterm-elections/",
+      "description": "The alleged post read, \"Republicans are going to WIN BOTH the House and Senate by historic numbers.\"",
+      "pubDate": 1796765580000,
+      "sourceId": "snopes",
+      "source": "Snopes",
+      "pays": "INT",
+      "langue": "en",
+      "bord": "neutre",
+      "themes": [
+        "auto-defense"
+      ]
+    },
+    {
+      "title": "Budget 2027 : le jeu du RN, qui fait monter la pression pour obtenir des concessions sur les retraites",
+      "link": "https://www.lefigaro.fr/politique/budget-2027-le-jeu-du-rn-qui-fait-monter-la-pression-pour-obtenir-des-concessions-sur-les-retraites-20261208",
+      "description": "DÉCRYPTAGE - Depuis plusieurs jours, Marine Le Pen et ses troupes laissent entendre qu’ils ne veulent pas « provoquer le chaos » et qu’ils ne censureront pas le gouvernement. Mais en coulisse, les coups de pression se sont enchaînés.",
+      "pubDate": 1796764908000,
+      "sourceId": "lefigaro",
+      "source": "Le Figaro",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "droite",
+      "themes": [
+        "economie",
+        "democratie"
+      ]
+    },
+    {
+      "title": "Education : Sophie Binet salue de «grandes victoires» des lycéens et étudiants",
+      "link": "https://www.liberation.fr/societe/education/education-sophie-binet-salue-de-grandes-victoires-des-lyceens-et-etudiants-20261208_FKJZXET3LVBZRAR3OYFKQ2BSPM/",
+      "description": "La secrétaire générale de la CGT applaudit dans une interview à Ouest-France que la mobilisation de la jeunesse ait fait «tomber deux réformes emblématiques d’Emmanuel Macron : la réforme du lycée et Parcoursup».",
+      "pubDate": 1796764260000,
+      "sourceId": "liberation",
+      "source": "Libération",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "gauche",
+      "themes": [
+        "education",
+        "luttes-sociales"
+      ]
+    },
+    {
+      "title": "La fonction publique vaudoise et genevoise à nouveau dans la rue pour protester contre les coupes",
+      "link": "https://www.rts.ch/info/regions/2026/article/fonction-publique-nouvelles-manifestations-a-lausanne-et-geneve-29441865.html?rts_source=rss_t",
+      "description": "Un peu moins d'un millier de fonctionnaires du canton de Vaud ont manifesté mardi à Lausanne contre les coupes budgétaires. A Genève, la mobilisation contre le projet du budget cantonal se poursuit également.",
+      "pubDate": 1796764247000,
+      "sourceId": "rts-info",
+      "source": "RTS Info",
+      "pays": "INT",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "luttes-sociales",
+        "economie"
+      ]
+    },
+    {
+      "title": "Les Talibans ont-ils interdit l'utilisation du prénom des femmes dans les hôpitaux ?",
+      "link": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261208-les-talibans-ont-ils-interdit-l-utilisation-du-pr%C3%A9nom-des-femmes-dans-les-h%C3%B4pitaux",
+      "description": "Direction l'Afghanistan où une nouvelle étape semble avoir été franchie dans la restriction des droits des femmes. Selon plusieurs enquêtes journalistiques, les autorités talibanes auraient interdit aux établissements de santé d'utiliser les noms des femmes. Mais cette allégation",
+      "pubDate": 1796763861000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "democratie",
+        "feminisme"
+      ]
+    },
+    {
+      "title": "«Nous refusons ce racket» : Le Pen annonce que le RN déposera un amendement pour «rétablir totalement» l'abattement fiscal des retraités",
+      "link": "https://www.lefigaro.fr/conjoncture/nous-refusons-ce-racket-le-pen-annonce-que-le-rn-deposera-un-amendement-pour-retablir-totalement-l-abattement-fiscal-des-retraites-20261208",
+      "description": "Dans sa copie finale du budget de la sécurité sociale, le gouvernement propose l’abaissement du plafond de l’abattement de 10% sur l’impôt sur le revenu dont bénéficient les retraités à 1000 euros.",
+      "pubDate": 1796763817000,
+      "sourceId": "lefigaro",
+      "source": "Le Figaro",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "droite",
+      "themes": [
+        "economie",
+        "democratie",
+        "sante"
+      ]
+    },
+    {
+      "title": "Mort de Quentin Deranque : les révélations de l’enquête accentuent la pression sur le député Raphaël Arnault, toujours soutenu par LFI",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/08/mort-de-quentin-deranque-les-revelations-de-l-enquete-accentuent-la-pression-sur-le-depute-raphael-arnault-toujours-soutenu-par-lfi_6819554_823448.html",
+      "description": "Mardi 8 décembre, la présidente du groupe LFI, pressée de questions, a accusé la presse de contribuer à la « violation du secret de l’enquête ». Le ministre de l’intérieur a confirmé qu’une « action judiciaire pour reconstitution de ligue dissoute » était engagée au sujet de la J",
+      "pubDate": 1796763043000,
+      "sourceId": "lemonde",
+      "source": "Le Monde",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "centre-gauche",
+      "themes": [
+        "democratie"
+      ]
+    },
+    {
+      "title": "Nétanyahou appelle à manifester, Eisenkot renchérit sur la commission d’enquête, un député de la coalition démissionne… Le point sur les tractations politiques en Israël",
+      "link": "https://www.liberation.fr/international/moyen-orient/netanyahou-appelle-a-manifester-eisenkot-rencherit-sur-la-commission-denquete-un-depute-de-la-coalition-demissionne-le-point-sur-les-tractations-politiques-en-israel-20261208_2B743EZAMFC7LOR5OT2NV5D7KM/",
+      "description": "«Libé» compile les trois informations de la journée à retenir sur la situation politique de l’Etat hébreu.",
+      "pubDate": 1796762824000,
+      "sourceId": "liberation",
+      "source": "Libération",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "gauche",
+      "themes": [
+        "international",
+        "democratie"
+      ]
+    },
+    {
+      "title": "Au Liban, le Hezbollah appelle à la grève générale, le gouvernement durcit le ton",
+      "link": "https://www.france24.com/fr/moyen-orient/20261208-au-liban-le-hezbollah-reconduit-son-appel-%C3%A0-la-gr%C3%A8ve-et-aux-manifestations-contre-le-gouvernement",
+      "description": "Alors que le mouvement dure déjà depuis plus d'une semaine, les partisans du Hezbollah ont été appelés, mardi, à faire grève et à manifester de nouveau contre le gouvernement, mercredi. Celui-ci venait de décider qu'il recourrait à la plus haute juridiction dédiée aux atteintes à",
+      "pubDate": 1796762445000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "democratie",
+        "luttes-sociales"
+      ]
+    },
+    {
+      "title": "L'ex-cheffe de cabinet adjointe d'Annelies Verlinden libérée sous conditions",
+      "link": "https://www.rtbf.be/article/l-ex-cheffe-de-cabinet-adjointe-d-annelies-verlinden-liberee-sous-conditions-11827273",
+      "description": "Selon le parquet, un signalement a été effectué le 10 juillet concernant une fraude potentielle lors de la procédure de...",
+      "pubDate": 1796762183000,
+      "sourceId": "rtbf-belgique",
+      "source": "RTBF Belgique",
+      "pays": "BE",
+      "langue": "fr",
+      "bord": "centre-gauche",
+      "themes": [
+        "corruption",
+        "justice"
+      ]
+    },
+    {
+      "title": "Cameroun: 94 partis politiques enregistrés pour les municipales, 84 pour les législatives de février 2027",
+      "link": "https://www.rfi.fr/fr/afrique/20261208-cameroun-94-partis-politiques-enregistr%C3%A9s-pour-les-municipales-84-pour-les-l%C3%A9gislatives-de-f%C3%A9vrier-2027",
+      "description": "Elections Cameroon a publié ce mardi 8 décembre les listes retenues pour le double scrutin législatif et municipal du 7 février 2027. Le parti au pouvoir salue le travail de l'organe électoral, mais l'opposition anglophone dénonce des rejets liés à l'insécurité. Seule certitude :",
+      "pubDate": 1796761902000,
+      "sourceId": "rfi-afrique",
+      "source": "RFI Afrique",
+      "pays": "INT",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "democratie",
+        "international"
+      ]
+    },
+    {
+      "title": "L'ex-cheffe de cabinet adjointe d'Annelies Verlinden, visée par une enquête pour corruption, libérée sous conditions - La Libre.be",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxONjBwU2pCUXJEcU05dW1OaG0wakRQRUNvYzRfMmtOSEkzQlR3eFJPZ0hDV3k1OWxWcDkxaHdlMVdyTTRZUV9EUzN3RmlsV1ZrY3labHBVNVF6T1JuTXk0M2VfbS1KVVVhQ0FoOUJqT0lxWW9kZzNJNlk1ekFNNE5zTUQ1X1h1YVl5eUY2akdHQzlOcDl4SW1VbkwyODRwSTg2Z1BwZmtkbEk2V2N2eG1jNTM5WURGZEhmSWN1WUZtYkdIclA0VUVxamxYUHRaQTF6Ump2YUF6bU9IczdabjhrVW5GNnc4UGRzWm02V0RhWUdlMDNEWTRYUVJfRlpJTV9sSFVOMTVqSmRtQnQxVzVIbkptWmlFSlRsVk5HX1JzdWxHbEZwM1E?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipgJBVV95cUxONjBwU2pCUXJEcU05dW1OaG0wakRQRUNvYzRfMmtOSEkzQlR3eFJPZ0hDV3k1OWxWcDkxaHdlMVdyTTRZUV9EUzN3RmlsV1ZrY3labHBVNVF6T1JuTXk0M2VfbS1KVVVhQ0FoOUJqT0lxWW9kZzNJNlk1ekFNNE5zTUQ1X1h1YVl5eUY2akdHQzlOcDl4SW1VbkwyODRwSTg2Z1BwZmtkbEk2V2",
+      "pubDate": 1796760660000,
+      "sourceId": "gn-corruption-be",
+      "source": "🇧🇪 Corruption · Belgique",
+      "pays": "BE",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "corruption"
+      ]
+    },
     {
       "title": "Droits TV de la Ligue 1. « C’est une progression mais la route est longue » : les clubs et la LFP se félicitent d’avoir un diffuseur",
       "link": "https://www.ouest-france.fr/sport/football/ligue-1/droits-tv-de-la-ligue-1-cest-une-progression-mais-la-route-est-longue-les-clubs-et-la-lfp-se-felicitent-davoir-un-diffuseur-befea5de-f340-11f1-af69-3079f260c458?utm_source=fluxpublicactu&amp;utm_medium=fluxrss&amp;utm_campaign=banquedecontenu",
@@ -67,21 +672,6 @@
       ]
     },
     {
-      "title": "Lawrence David conteste une nouvelle loi du Québec au nom de la Constitution",
-      "link": "https://ici.radio-canada.ca/article/info/2305889/lawrence-david-contestation-lieutenante-gouverneure",
-      "description": "Le professeur reproche aux élus d'avoir empêché la lieutenante-gouverneure de lire son discours d'ouverture.",
-      "pubDate": 1796760028000,
-      "sourceId": "radio-canada",
-      "source": "Radio-Canada",
-      "pays": "INT",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "democratie",
-        "education"
-      ]
-    },
-    {
       "title": "Affaire Deranque: à l’Assemblée, la pression s’accentue sur Raphaël Arnault",
       "link": "https://www.mediapart.fr/journal/politique/081226/affaire-deranque-l-assemblee-la-pression-s-accentue-sur-raphael-arnault",
       "description": "La présidente de l’Assemblée nationale, la droite et l’extrême droite parlementaires réclament la démission du député La France insoumise. Le mouvement mélenchoniste, lui, fait corps autour de cet ancien militant antifasciste et lui réitère sa confiance «pleine et entière», en ma",
@@ -109,6 +699,20 @@
       "bord": "centre-gauche",
       "themes": [
         "democratie"
+      ]
+    },
+    {
+      "title": "Soupçonnée de corruption, l’ancienne cheffe de cabinet adjointe d’Annelies Verlinden a été libérée sous strictes conditions - RTL Info",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOEl4blZ2M3hnMFItZzNYSU1WVlFjLWpnTHNLLUEteHFzV0JrVzVXUHlPYkZ5TmxiT2dJazZTWTZieEpRN2lDVkJpTGNCemdnV2l2bTJtT2FZeXJiNnpQd2s3eDZONWlhOXlQd1FQdVNQcUNObW1XVi1JZnExMGZmdlNISHpvcEZHWnJCZG5sMmF5OExrRXhIYWptODlDRmNEc29GSHVrRDdUTG1acHp0NEpnYnVyU3hDdzVCZV9kMHZnM1Q5aGN5UFJTdGVsdk9LQ3k4aQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOEl4blZ2M3hnMFItZzNYSU1WVlFjLWpnTHNLLUEteHFzV0JrVzVXUHlPYkZ5TmxiT2dJazZTWTZieEpRN2lDVkJpTGNCemdnV2l2bTJtT2FZeXJiNnpQd2s3eDZONWlhOXlQd1FQdVNQcUNObW1XVi1JZnExMGZmdlNISHpvcEZHWnJCZG5sMmF5OExrRXhIYWptODlDRmNEc29GSHVrRDdUTG",
+      "pubDate": 1796759502000,
+      "sourceId": "gn-corruption-be",
+      "source": "🇧🇪 Corruption · Belgique",
+      "pays": "BE",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "corruption"
       ]
     },
     {
@@ -154,21 +758,6 @@
       "bord": "centre-droite",
       "themes": [
         "corruption"
-      ]
-    },
-    {
-      "title": "Israël : Eisenkot se rapproche d’un accord avec les ultra-orthodoxes malgré la grogne",
-      "link": "https://ici.radio-canada.ca/article/info/2305909/israel-eisenkot-gouvernement-netanyahou",
-      "description": "L'ex-chef d'état-major a jusqu'à lundi pour solliciter la confiance des députés israéliens.",
-      "pubDate": 1796758362000,
-      "sourceId": "radio-canada",
-      "source": "Radio-Canada",
-      "pays": "INT",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "democratie",
-        "international"
       ]
     },
     {
@@ -260,9 +849,9 @@
       ]
     },
     {
-      "title": "Deux policiers du poste de quartier 39 à Montréal-Nord ont demandé un procès devant jury",
+      "title": "Deux ex-policiers du poste de quartier 39 à Montréal-Nord demandent un procès devant jury",
       "link": "https://www.ledevoir.com/actualites/justice/1031123/deux-policiers-poste-quartier-39-montreal-nord-ont-demande-proces-devant-jury",
-      "description": "Accusés de voie de fait et d’abus de confiance, Zachary Belzil et Vincent Routhier ont comparu mardi par leurs avocats.",
+      "description": "Accusés de voies de fait et d’abus de confiance, ils ont comparu par l’entremise de leurs avocats.",
       "pubDate": 1796756400000,
       "sourceId": "ledevoir",
       "source": "Le Devoir",
@@ -286,6 +875,21 @@
       "bord": "centre-gauche",
       "themes": [
         "luttes-sociales"
+      ]
+    },
+    {
+      "title": "De l’intox russe à l’incident diplomatique, comment un faux verbatim d’Emmanuel Macron a circulé",
+      "link": "https://www.france24.com/fr/france/20261208-de-l-intox-russe-%C3%A0-l-incident-diplomatique-comment-un-faux-verbatim-d-emmanuel-macron-a-circul%C3%A9",
+      "description": "Une fausse transcription d’une prétendue conversation entre Emmanuel Macron et le premier ministre britannique Andy Burnham sur la guerre en Ukraine a été relayée par tout un réseau de propagande russe. La rédaction des Observateurs de France 24 a pu analyser le mode opératoire d",
+      "pubDate": 1796755846000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "international",
+        "auto-defense"
       ]
     },
     {
@@ -319,21 +923,6 @@
       ]
     },
     {
-      "title": "Gadi Eisenkot obtient le feu vert des rabbins pour la formation d'un gouvernement sans Benyamin Netanyahou - Le Temps",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd0ExWDFxM1ZCcElzWGpuVkJFNkRDemNfQXFBR0N2ck01WGt2ZWtVTk1YSWlTUlVIWFlfbm5KdzN5WVM5ekl1VWhjMkR1RmVFN3JDdmEwN256RDdCVElBcHZmaTh3QVlId29SYlNlVk0yZmthYWhrN21MdXd1YmIwWmhBNHJ3RmFrWnh2X1FYOWh4eXR3UmJIRzRXcGlSZ2Y0QV8ydjhDUjJ4ekRMNU0wSHRKb1NJSTVyVnpmdWFmNEQwWGYzSElwSERkM2dOTzR6UVZPTXo0dUU4NnlkVW5sZg?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd0ExWDFxM1ZCcElzWGpuVkJFNkRDemNfQXFBR0N2ck01WGt2ZWtVTk1YSWlTUlVIWFlfbm5KdzN5WVM5ekl1VWhjMkR1RmVFN3JDdmEwN256RDdCVElBcHZmaTh3QVlId29SYlNlVk0yZmthYWhrN21MdXd1YmIwWmhBNHJ3RmFrWnh2X1FYOWh4eXR3UmJIRzRXcGlSZ2Y0QV8ydjhDUjJ4ek",
-      "pubDate": 1796755068000,
-      "sourceId": "letemps",
-      "source": "Le Temps",
-      "pays": "INT",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "democratie",
-        "education"
-      ]
-    },
-    {
       "title": "Expulsions massives, fin de la culpabilité post-nazie… En Saxe-Anhalt, les terrifiantes promesses du nouveau président d’extrême droite",
       "link": "https://www.humanite.fr/monde/allemagne/expulsions-massives-fin-de-la-culpabilite-post-nazie-en-saxe-anhalt-les-terrifiantes-promesses-du-nouveau-president-dextreme-droite",
       "description": "Le candidat de l’AfD Ulrich Siegmund a été élu par une majorité absolue de députés, ce mardi 8 décembre, à la tête du nouvel exécutif du Land. L’impétrant avait mis en avant expulsions massives des étrangers, constitution de brigades de citoyens suppléant la police et réduction d",
@@ -346,6 +935,20 @@
       "themes": [
         "democratie",
         "international"
+      ]
+    },
+    {
+      "title": "Le conseil de politique nucléaire fixe le cap pour la prochaine décennie avec le lancement de réacteurs innovants",
+      "link": "https://www.lefigaro.fr/flash-eco/le-conseil-de-politique-nucleaire-fixe-le-cap-pour-la-prochaine-decennie-avec-le-lancement-de-reacteurs-innovants-20261208",
+      "description": "DÉCRYPTAGE - Au terme du Conseil de politique nucléaire, le gouvernement n’a pas seulement annoncé la construction de 6 nouveaux EPR 2. Petits réacteurs modulaires, réacteurs à neutrons rapides : les technologies nucléaires du futur sont aussi mises en avant.",
+      "pubDate": 1796754600000,
+      "sourceId": "lefigaro",
+      "source": "Le Figaro",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "droite",
+      "themes": [
+        "democratie"
       ]
     },
     {
@@ -412,23 +1015,23 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYzJwQVBOOXN4VEh4bHMyb2Ixc3Q4RzBxYjl4TUZjVmk3N0hsLTdrSTRCZGhGMnNHYmVxZFBWTUZ3bDV3dF9ycnZWaGxFNDN2OFQxZUJpSU9aZ2lvYVdFS0pDVmVqVERMeHZOOHdkVVJYS0JmX192VlBfbEhfZmVuZXhzMnNKUE84LXo1Q0ZoaFMzZzBnQXRLUGFXTlE3aC1HSjR5WXJRd0pFVjl5R1Nr?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPYzJwQVBOOXN4VEh4bHMyb2Ixc3Q4RzBxYjl4TUZjVmk3N0hsLTdrSTRCZGhGMnNHYmVxZFBWTUZ3bDV3dF9ycnZWaGxFNDN2OFQxZUJpSU9aZ2lvYVdFS0pDVmVqVERMeHZOOHdkVVJYS0JmX192VlBfbEhfZmVuZXhzMnNKUE84LXo1Q0ZoaFMzZzBnQXRLUGFXTlE3aC1HSjR5WXJRd0pFVj",
       "pubDate": 1796753516000,
-      "sourceId": "lecho",
-      "source": "L'Écho",
+      "sourceId": "gn-democratie-be",
+      "source": "🇧🇪 Démocratie · Belgique",
       "pays": "BE",
       "langue": "fr",
-      "bord": "droite",
+      "bord": "neutre",
       "themes": [
         "democratie"
       ]
     },
     {
-      "title": "Pourquoi l’élection d’Ulrich Siegmund, premier dirigeant d’extrême droite à la tête d’un Land depuis 1949, marque une rupture historique",
+      "title": "L’élection d’Ulrich Siegmund, premier dirigeant d’extrême droite à la tête d’un Land depuis la fondation de la RFA en 1949, marque une rupture historique",
       "link": "https://www.lemonde.fr/international/article/2026/12/08/pourquoi-l-election-d-ulrich-siegmund-premier-dirigeant-d-extreme-droite-a-la-tete-d-un-land-depuis-1949-marque-une-rupture-historique_6819545_3210.html",
-      "description": "L’élu d’Alternative für Deutschland a été investi, mardi 8 décembre, ministre-président de Saxe-Anhalt, grâce au soutien de cinq élus issus d’autres partis que l’AfD, qui lui ont permis d’obtenir la majorité. Certains d’entre eux sont possiblement issus du parti chrétien-démocrat",
+      "description": "L’élu d’Alternative pour l’Allemagne a été investi, mardi 8 décembre, ministre-président de Saxe-Anhalt, grâce au soutien de cinq élus issus d’autres partis que l’AfD, qui lui ont permis d’obtenir la majorité. Certains d’entre eux sont possiblement issus du parti chrétien-démocra",
       "pubDate": 1796753341000,
-      "sourceId": "lemonde",
-      "source": "Le Monde",
-      "pays": "FR",
+      "sourceId": "lemonde-international",
+      "source": "Le Monde International",
+      "pays": "INT",
       "langue": "fr",
       "bord": "centre-gauche",
       "themes": [
@@ -436,21 +1039,7 @@
       ]
     },
     {
-      "title": "Des milliers de manifestants contre C-39 défilent en marge du sommet de l’APN à Ottawa",
-      "link": "https://ici.radio-canada.ca/article/autochtones/2305637/manifestation-sommet-chefs-premieres-nations-c-39",
-      "description": "Autochtones et allochtones marchent au rythme des tambours à Ottawa, bousculant l'horaire du sommet de l'APN.",
-      "pubDate": 1796753237000,
-      "sourceId": "radio-canada",
-      "source": "Radio-Canada",
-      "pays": "INT",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "luttes-sociales"
-      ]
-    },
-    {
-      "title": "Berry met en garde Aoun : « L’unité nationale et la paix civile » sont menacées par la décision du gouvernement ; le Hezbollah appelle à une grève et des manifestations mercredi | Direct - L'Orient-Le Jour",
+      "title": "Plusieurs militaires blessés sur la route de l’aéroport ; le Hezbollah prend ses distances avec l’appel à la mobilisation mercredi | Direct - L'Orient-Le Jour",
       "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNNlY1QUlSd2EwVFdGR3ZQQ25yN2ExQ2xxWkZGUWU3dFNxVl9Md3l3VGgyRndJcWtOclhPTk4ySU1wampXamVqLThzM29zbk0ydHVzX3JtQTZ4Y3pMSnlJWUV4TDFyQjN5Vm9OMC1JOWF0dmtlY3hsc0ZNWHpUaDN5alhMR2x5cXZMckJFYXU4dHFVNlJ3M2YwYl9HbDd3dWZaazZuNXl6SFJ4QVRpdWdfRnhoMTdzSTRFNHN0ME5pM19GUHctcVN0UU9iaGNzZHFXVUJkVUlHaTJOcFJaVFgwa0NKWTJjV3pwdEl6WEFhdHduZEdiYVRUNk9Xd19NbUI2SVhVY2NKY1ZrUkUtZ0dFU1huSWdrWURRN1E?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMimgJBVV95cUxNNlY1QUlSd2EwVFdGR3ZQQ25yN2ExQ2xxWkZGUWU3dFNxVl9Md3l3VGgyRndJcWtOclhPTk4ySU1wampXamVqLThzM29zbk0ydHVzX3JtQTZ4Y3pMSnlJWUV4TDFyQjN5Vm9OMC1JOWF0dmtlY3hsc0ZNWHpUaDN5alhMR2x5cXZMckJFYXU4dHFVNlJ3M2YwYl9HbDd3dWZaazZuNXl6SFJ4QV",
       "pubDate": 1796752980000,
@@ -460,8 +1049,7 @@
       "langue": "fr",
       "bord": "neutre",
       "themes": [
-        "luttes-sociales",
-        "democratie"
+        "luttes-sociales"
       ]
     },
     {
@@ -485,11 +1073,11 @@
       "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/08/le-gouvernement-lecornu-peut-il-resister-a-la-censure-apres-avoir-declenche-l-article-49-3-sur-le-budget-de-la-secu-explorez-les-differents-scenarios-avec-notre-simulateur_6819533_4355770.html",
       "description": "Après avoir engagé la responsabilité de son gouvernement pour faire adopter le premier segment du projet de loi budgétaire, Sébastien Lecornu est confronté à deux motions de censure qui seront examinées vendredi 11 décembre. Grâce à notre outil, envisagez les divers scénarios pos",
       "pubDate": 1796752794000,
-      "sourceId": "lemonde",
-      "source": "Le Monde",
+      "sourceId": "decodeurs",
+      "source": "Les Décodeurs (Le Monde)",
       "pays": "FR",
       "langue": "fr",
-      "bord": "centre-gauche",
+      "bord": "neutre",
       "themes": [
         "democratie",
         "economie"
@@ -537,21 +1125,6 @@
       "themes": [
         "luttes-sociales",
         "international"
-      ]
-    },
-    {
-      "title": "Budget 2027 : le jeu du RN, qui fait monter la pression pour obtenir des concessions sur les retraites",
-      "link": "https://www.lefigaro.fr/politique/budget-2027-le-jeu-du-rn-qui-fait-monter-la-pression-pour-obtenir-des-concessions-sur-les-retraites-20261208",
-      "description": "DÉCRYPTAGE - Depuis plusieurs jours, Marine Le Pen et ses troupes laissent entendre qu’ils ne veulent pas « provoquer le chaos » et qu’ils ne censureront pas le gouvernement. Mais en coulisse, les coups de pression se sont enchaînés.",
-      "pubDate": 1796751900000,
-      "sourceId": "lefigaro",
-      "source": "Le Figaro",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "droite",
-      "themes": [
-        "economie",
-        "democratie"
       ]
     },
     {
@@ -677,6 +1250,20 @@
       ]
     },
     {
+      "title": "Logement : LFI promet l’enfer aux propriétaires-bailleurs - l'Opinion",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRl9CVXZNLXJJYkhYQlcxbkh6ZU1aZXZ5eFh5S1NmMW5FcG13Y1owU0RFLVhhbC1pREZLTFBBWHMyR2N1S3NMY24zMHdoRnNqTjZtSFNNb0l6NHJZNHNFblh2RklyYTJqbFBPaVdxMU50a3o1ajR4QUtIYlBlRXNxUk9ETUhXeEUwTmphcGJEakE?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQRl9CVXZNLXJJYkhYQlcxbkh6ZU1aZXZ5eFh5S1NmMW5FcG13Y1owU0RFLVhhbC1pREZLTFBBWHMyR2N1S3NMY24zMHdoRnNqTjZtSFNNb0l6NHJZNHNFblh2RklyYTJqbFBPaVdxMU50a3o1ajR4QUtIYlBlRXNxUk9ETUhXeEUwTmphcGJEakE?oc=5\" target=\"_blank\">Logement : L",
+      "pubDate": 1796750100000,
+      "sourceId": "lopinion",
+      "source": "L'Opinion",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "droite",
+      "themes": [
+        "luttes-sociales"
+      ]
+    },
+    {
       "title": "«Ce bandeau constituait un signe distinctif» : à Lyon, la prestation de serment d’une jeune avocate tourne à la polémique",
       "link": "https://www.lefigaro.fr/actualite-france/ce-bandeau-constituait-un-signe-distinctif-a-lyon-la-prestation-de-serment-d-une-jeune-avocate-tourne-a-la-polemique-20261208",
       "description": "Sommée d’enlever son couvre-chef durant la cérémonie, la jeune femme a le soutien du Syndicat des avocats de France, marqué très à gauche. Ce dernier souffle sur les braises et ravive un débat pourtant tranché par le Conseil d’État.",
@@ -708,6 +1295,21 @@
       ]
     },
     {
+      "title": "Réforme du chômage en Belgique : jusqu’à 80.000 demandeurs d’emploi vont pouvoir récupérer leurs allocations, la facture pourrait être salée - Sudinfo",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSzRxSjRaLWpMT2Z6Q2ttMVlPYzBWaVZJVDJTNnZxc2JKN2oySWZsNEp6dGEyVldHOWp2NWNHVnAyZG1kaDFKVXBnQnNvQXg0Nlg3MV9PUWJzc0dkY2pmbENma2FwTkFmZE1yaXBTdTZ5ZHNoMEw3bUJxTlZqOWxrWTJOalU4SHQxN1BhWXdFRnlUSzZnRDdOa0FDSGRGRmw2UC1DOWM5Q3FWRGtITW1mNVNaY09HUU5ucEJxem81Q2dEdzF4Wmc?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPSzRxSjRaLWpMT2Z6Q2ttMVlPYzBWaVZJVDJTNnZxc2JKN2oySWZsNEp6dGEyVldHOWp2NWNHVnAyZG1kaDFKVXBnQnNvQXg0Nlg3MV9PUWJzc0dkY2pmbENma2FwTkFmZE1yaXBTdTZ5ZHNoMEw3bUJxTlZqOWxrWTJOalU4SHQxN1BhWXdFRnlUSzZnRDdOa0FDSGRGRmw2UC1DOWM5Q3FWRG",
+      "pubDate": 1796749821000,
+      "sourceId": "sudinfo-hainaut",
+      "source": "Sudinfo Hainaut",
+      "pays": "BE",
+      "langue": "fr",
+      "bord": "centre",
+      "themes": [
+        "luttes-sociales",
+        "economie"
+      ]
+    },
+    {
       "title": "Pourquoi Bolloré s’est-il fait tarter ?",
       "link": "https://frustrationmagazine.fr/pourquoi-bollore-s-est-il-fait-tarter",
       "description": "Alors que Vincent Bolloré, le milliardaire d’extrême droite, se rendait tranquillement à son procès pour corruption du président du Togo, un homme aux cheveux grisonnants s’est jeté sur lui pour lui asséner une grosse mandale dans la tronche. Cet homme c’est Michel Bosio et c’est",
@@ -723,9 +1325,9 @@
       ]
     },
     {
-      "title": "Eisenkot se rapproche d’un accord avec les ultra-orthodoxes, malgré la grogne dans ses rangs",
+      "title": "Nétanyahou appelle à manifester contre Eisenkot, qui s’apprête à demander un vote de confiance",
       "link": "https://www.ledevoir.com/monde/moyen-orient/1031066/eisenkot-rapproche-accord-ultra-orthodoxes-malgre-grogne-rangs",
-      "description": "L’ancien général de 66 ans veut mettre en place un «gouvernement d’urgence» minoritaire pour remplacer celui de Nétanyahou.",
+      "description": "Une entente avec les ultra-orthodoxes prévoit d’exempter du service militaire les étudiants religieux.",
       "pubDate": 1796749620000,
       "sourceId": "ledevoir",
       "source": "Le Devoir",
@@ -872,6 +1474,20 @@
       ]
     },
     {
+      "title": "Eisenkot contre Netanyahou, les dernières heures d’une bataille féroce au parlement israélien - Le Temps",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ0VSckZtWW9mZ1dRTzctSEtreV9DOWNURVl4ZGVjQ2dtVU9WSFc3emNIOGZ3OW1ZdHFRTi1zUVRQaHBURVNWdmJ2REhnNkJuenJPYWVhNHNEeTdLajdfalRQYUNzczFpZXRDRHpRb2YxdnZpNFJGUm94eFNVU3RHQTlxZ1pmcFlXQUozVkRLZmFJbm9RZjlULU9zV2Q4ajVUaDFUYTNTM1BIaWU5emxPeVdsS01rbGFsNjI2S215anpzMjZ0OVdsNDlsLXZJZw?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ0VSckZtWW9mZ1dRTzctSEtreV9DOWNURVl4ZGVjQ2dtVU9WSFc3emNIOGZ3OW1ZdHFRTi1zUVRQaHBURVNWdmJ2REhnNkJuenJPYWVhNHNEeTdLajdfalRQYUNzczFpZXRDRHpRb2YxdnZpNFJGUm94eFNVU3RHQTlxZ1pmcFlXQUozVkRLZmFJbm9RZjlULU9zV2Q4ajVUaDFUYTNTM1BIaW",
+      "pubDate": 1796748513000,
+      "sourceId": "letemps",
+      "source": "Le Temps",
+      "pays": "INT",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "democratie"
+      ]
+    },
+    {
       "title": "Kenya : La Haute Cour annule un accord de santé signé avec les États-Unis",
       "link": "https://www.france24.com/fr/vid%C3%A9o/20261208-kenya-la-haute-cour-annule-un-accord-de-sant%C3%A9-sign%C3%A9-avec-les-%C3%A9tats-unis",
       "description": "L’accord de 2,5 milliards de dollars signé avec les États-Unis en décembre 2025 devait financer des projets dans la santé au Kenya. Selon la Haute cour, le processus qui a mené à sa signature par Nairobi et Washington va à l’encontre de la Constitution.",
@@ -960,7 +1576,7 @@
       ]
     },
     {
-      "title": "Boucle du Hainaut : le gouvernement wallon veut des garanties d'Elia - Notélé",
+      "title": "Boucle du Hainaut : le gouvernement wallon veut des garanties d'Elia - notélé",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQakRVREZxYmpsc195OFNYdzBhOVlUeWJyLXk1SE5sVmRQeGNOVUVRRHMwaDN1dktqNGh2V0NaNUcwT3VUNUMtcE10ZVJIMFJURWNXUUhHQWpabEw4Q0gtV0FWX1g4Y0JKbThtQm1FWjNDek9tRmt5NDBoZmxpcHJpczROME0yYUc2U0V0N2ZGN1N6dl9WUkluWXBqX0dtSUlqeTN6bkZDQTBTUURpY3Rv?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQakRVREZxYmpsc195OFNYdzBhOVlUeWJyLXk1SE5sVmRQeGNOVUVRRHMwaDN1dktqNGh2V0NaNUcwT3VUNUMtcE10ZVJIMFJURWNXUUhHQWpabEw4Q0gtV0FWX1g4Y0JKbThtQm1FWjNDek9tRmt5NDBoZmxpcHJpczROME0yYUc2U0V0N2ZGN1N6dl9WUkluWXBqX0dtSUlqeTN6bkZDQTBTUU",
       "pubDate": 1796746800000,
@@ -1065,7 +1681,7 @@
     {
       "title": "RTS Première repense sa grille de fond en comble pour l'été 2027",
       "link": "https://www.rts.ch/info/suisse/2026/article/rts-premiere-une-refonte-majeure-de-sa-grille-pour-l-ete-2027-29441520.html?rts_source=rss_t",
-      "description": "La chaîne radio RTS Première prépare une refonte majeure de ses programmes, dès l'été 2027. Ce chantier s'accompagnera de la disparition ou de la refonte d'émissions historiques. Le Syndicat suisse des médias dénonce un nouveau changement dans une période de grand bouleversement.",
+      "description": "La chaîne radio RTS Première prépare une refonte majeure de ses programmes, dès l'été 2027. Ce chantier s'accompagnera de la disparition ou de la refonte d'émissions historiques. Le syndicat des médias dénonce un nouveau changement dans une période de grand bouleversement.",
       "pubDate": 1796744779000,
       "sourceId": "rts-info",
       "source": "RTS Info",
@@ -1086,6 +1702,20 @@
       "pays": "INT",
       "langue": "fr",
       "bord": "neutre",
+      "themes": [
+        "democratie"
+      ]
+    },
+    {
+      "title": "Chinon, Nogent-sur-Seine… Emmanuel Macron dévoile les sites choisis pour 8 réacteurs nucléaires supplémentaires",
+      "link": "https://www.lefigaro.fr/societes/chinon-nogent-sur-seine-emmanuel-macron-devoile-les-sites-choisis-pour-8-reacteurs-nucleaires-supplementaires-20261208",
+      "description": "À l’occasion du Conseil de politique nucléaire, le gouvernement acte la construction de 8 EPR 2 en sus des 6 déjà lancés. Il s’agit de garantir l’approvisionnement en électricité de la France pour le prochain siècle, le tout en maîtrisant les coûts de construction. La France a au",
+      "pubDate": 1796744022000,
+      "sourceId": "lefigaro",
+      "source": "Le Figaro",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "droite",
       "themes": [
         "democratie"
       ]
@@ -1257,7 +1887,7 @@
       "title": "Fraude fiscale, corruption, fraude sociale: le futur parquet financier franchit une étape décisive - 7sur7.be",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM1BBalVEQVd1MnlfWm5LMDZnMWpzeDNmT1ZKRDJoTVpJQTNQXzJIemwwemtDT3c4czJGM0FMbDdSZUpVSXZNNFU3QW9oUEc0TW5NMXFPOEFVMWk1WjROazVUSWcxd0hSSVEzelFiRHZyZ0dqTGFVWF84ajJUcFI5X1piV0lqNnNMVDg0eVRZbVdlUzZkRVQwelUwdFZoUEItUVZReW1DODZvZGRDQU5PZkpFelI1UkU0QXFPWURJZWdlcGlXUklJT3NFRDRnRHJh?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM1BBalVEQVd1MnlfWm5LMDZnMWpzeDNmT1ZKRDJoTVpJQTNQXzJIemwwemtDT3c4czJGM0FMbDdSZUpVSXZNNFU3QW9oUEc0TW5NMXFPOEFVMWk1WjROazVUSWcxd0hSSVEzelFiRHZyZ0dqTGFVWF84ajJUcFI5X1piV0lqNnNMVDg0eVRZbVdlUzZkRVQwelUwdFZoUEItUVZReW1DODZvZG",
-      "pubDate": 1796741040000,
+      "pubDate": 1796741333000,
       "sourceId": "gn-corruption-be",
       "source": "🇧🇪 Corruption · Belgique",
       "pays": "BE",
@@ -1354,6 +1984,34 @@
         "justice",
         "luttes-sociales",
         "economie"
+      ]
+    },
+    {
+      "title": "Comment les médias entretiennent les clichés sur la précarité (et comment y remédier)",
+      "link": "https://www.rtbf.be/article/comment-les-medias-entretiennent-les-cliches-sur-la-precarite-et-comment-y-remedier-11827014",
+      "description": "Comment les médias contribuent-ils, parfois malgré eux, à entretenir ces mécanismes de marginalisation ? Pour y...",
+      "pubDate": 1796739051000,
+      "sourceId": "rtbf-info",
+      "source": "RTBF Info",
+      "pays": "BE",
+      "langue": "fr",
+      "bord": "centre-gauche",
+      "themes": [
+        "luttes-sociales"
+      ]
+    },
+    {
+      "title": "Contrôle aérien belge : la menace de grève plane sur les vols dès le 9 décembre - MisterTravel",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMC1xczBJRi1CV2ZKTWsxVmRERHdtSGxnck5HNUN2M1FVWFRiY3l4VXd2U1d1aXNheDNFZnF4VXp1TjFMXzJBWnFYWlpUUWJBbDlxWWZmajdFSEdVNVhrODFLQ29OUkhmY2N4dEdITGVPR3BzejNESzRTWTJsT29ocHJOVk4wdFNlTVRsNGdmRkJOb2ZfUUlOZDllTnlkcnhKLU9TSUtDR09ZT2l4cGF2WER5N1lYZw?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQMC1xczBJRi1CV2ZKTWsxVmRERHdtSGxnck5HNUN2M1FVWFRiY3l4VXd2U1d1aXNheDNFZnF4VXp1TjFMXzJBWnFYWlpUUWJBbDlxWWZmajdFSEdVNVhrODFLQ29OUkhmY2N4dEdITGVPR3BzejNESzRTWTJsT29ocHJOVk4wdFNlTVRsNGdmRkJOb2ZfUUlOZDllTnlkcnhKLU9TSUtDR09ZT2",
+      "pubDate": 1796738400000,
+      "sourceId": "gn-luttes-be",
+      "source": "🇧🇪 Luttes sociales · Belgique",
+      "pays": "BE",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "luttes-sociales"
       ]
     },
     {
@@ -1504,7 +2162,7 @@
       ]
     },
     {
-      "title": "Les marins remorqueurs suspendent leur grève après \"des avancées décisives\" - Franceinfo",
+      "title": "Les marins remorqueurs suspendent leur grève après \"des avancées décisives\" - franceinfo",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYUNWWHhzUjIwRHdzYWxsdU04ZGZnWU5xZ3BaemNzcldNTmVJN0d2Z1gydU12RUkzTUMzQUpldThGTXdRVmtHOVhSTEEtX2NObkx4THFCVXdvaFZrX1BnenAxLUFVM2lwZE9Hb0pNa3FEcVd5U3VIOTdjQWVRa1dPYTNKbEp6dU8xOXliaXpYSWduRHNzbDBVNWoxb3Q4YUFtSnZjdmRZTFpIVlVxNmF3amx1T3lNUTZCQU5Pc3dJU0FNVnVvNHc?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQYUNWWHhzUjIwRHdzYWxsdU04ZGZnWU5xZ3BaemNzcldNTmVJN0d2Z1gydU12RUkzTUMzQUpldThGTXdRVmtHOVhSTEEtX2NObkx4THFCVXdvaFZrX1BnenAxLUFVM2lwZE9Hb0pNa3FEcVd5U3VIOTdjQWVRa1dPYTNKbEp6dU8xOXliaXpYSWduRHNzbDBVNWoxb3Q4YUFtSnZjdmRZTFpIVl",
       "pubDate": 1796733105000,
@@ -1529,6 +2187,20 @@
       "bord": "neutre",
       "themes": [
         "transparence"
+      ]
+    },
+    {
+      "title": "Une vingtaine de supermarchés Lidl en grève en Wallonie ce mardi - DHnet",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVFVGRlpfbzBCeFV4ZTd1NG9BMEZMUlJfdDRDY1hGbV9mbE9rbWhpbm1LYzUyeXdpQ1hqU3pOSURqMXEtTTBLNDl6Nks2elJZNTVhLW5KZFRCSVplSWlaYUM3bGU1UkNnZHZCajQ1b3ZyWVFZOUNLQnJEcUFITmFSeDUzNFJQNDBiaUJXcTduZXM0SDFRZFlUN2NwdnJKS0pWZlRhZHFuRW4xaWk1clVkd3RoOWNmQk5PWmxYOFozMC1jZ0FSbkM5Qg?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVFVGRlpfbzBCeFV4ZTd1NG9BMEZMUlJfdDRDY1hGbV9mbE9rbWhpbm1LYzUyeXdpQ1hqU3pOSURqMXEtTTBLNDl6Nks2elJZNTVhLW5KZFRCSVplSWlaYUM3bGU1UkNnZHZCajQ1b3ZyWVFZOUNLQnJEcUFITmFSeDUzNFJQNDBiaUJXcTduZXM0SDFRZFlUN2NwdnJKS0pWZlRhZHFuRW4xaW",
+      "pubDate": 1796732400000,
+      "sourceId": "gn-luttes-be",
+      "source": "🇧🇪 Luttes sociales · Belgique",
+      "pays": "BE",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "luttes-sociales"
       ]
     },
     {
@@ -1775,6 +2447,21 @@
         "economie",
         "justice",
         "corruption"
+      ]
+    },
+    {
+      "title": "Gadi Eisenkot obtient le feu vert des rabbins pour la formation d'un gouvernement sans Benyamin Netanyahou - Le Temps",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd0ExWDFxM1ZCcElzWGpuVkJFNkRDemNfQXFBR0N2ck01WGt2ZWtVTk1YSWlTUlVIWFlfbm5KdzN5WVM5ekl1VWhjMkR1RmVFN3JDdmEwN256RDdCVElBcHZmaTh3QVlId29SYlNlVk0yZmthYWhrN21MdXd1YmIwWmhBNHJ3RmFrWnh2X1FYOWh4eXR3UmJIRzRXcGlSZ2Y0QV8ydjhDUjJ4ekRMNU0wSHRKb1NJSTVyVnpmdWFmNEQwWGYzSElwSERkM2dOTzR6UVZPTXo0dUU4NnlkVW5sZg?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd0ExWDFxM1ZCcElzWGpuVkJFNkRDemNfQXFBR0N2ck01WGt2ZWtVTk1YSWlTUlVIWFlfbm5KdzN5WVM5ekl1VWhjMkR1RmVFN3JDdmEwN256RDdCVElBcHZmaTh3QVlId29SYlNlVk0yZmthYWhrN21MdXd1YmIwWmhBNHJ3RmFrWnh2X1FYOWh4eXR3UmJIRzRXcGlSZ2Y0QV8ydjhDUjJ4ek",
+      "pubDate": 1796719150000,
+      "sourceId": "letemps",
+      "source": "Le Temps",
+      "pays": "INT",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "democratie",
+        "education"
       ]
     },
     {
@@ -2809,6 +3496,21 @@
       ]
     },
     {
+      "title": "Grève des remorqueurs : la reprise du travail ou non votée en assemblée générale ce mardi 8 décembre - Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcFo3T2JGMTJGSE4wREpLdlY3TlUzYTdoNGZkSjEzWkZNejFhaXJpNVJKelNGbjdKekdwUm5zaGFHXzJOT3ZsNVBlX0lhNWN3N3dTUXdoUzBkYmQ5LW5jWFZZOFFTTUNJZjY1S0FJb3E1ZlQ3Q2ZYblNLSFZNSHkySjU5Qzl5WGVxZnpLTThjZGN5aDAyZTJpaVdRUi1vVWwzUWZwMnNjNkhveFRwcjJaWHk0X05IS05XY0pZNV9URzh5UklYSUNZcUI5QTNtOVZjZGNIbzgzdTVyamZ2enFIcmExLWlTalFMNlNDTnA4c1pOZFozX1Q0QTdTQQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcFo3T2JGMTJGSE4wREpLdlY3TlUzYTdoNGZkSjEzWkZNejFhaXJpNVJKelNGbjdKekdwUm5zaGFHXzJOT3ZsNVBlX0lhNWN3N3dTUXdoUzBkYmQ5LW5jWFZZOFFTTUNJZjY1S0FJb3E1ZlQ3Q2ZYblNLSFZNSHkySjU5Qzl5WGVxZnpLTThjZGN5aDAyZTJpaVdRUi1vVWwzUWZwMnNjNkhveF",
+      "pubDate": 1796680437000,
+      "sourceId": "gn-luttes-fr",
+      "source": "🇫🇷 Luttes sociales · France",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "luttes-sociales",
+        "democratie"
+      ]
+    },
+    {
       "title": "Gambie : pour le président Barrow réélu, l'emploi sera une \"priorité\"",
       "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261207-gambie-le-pr%C3%A9sident-barrow-r%C3%A9%C3%A9lu-pour-cinq-ans-l-emploi-sera-une-priorit%C3%A9",
       "description": "Au lendemain de la réélection du président gambien Adama Barrow pour un troisième mandat, ses détracteurs comme ses soutiens attendent maintenant qu'il lutte plus efficacement contre le chômage et la pauvreté. Au pouvoir depuis 10 ans, Adama Barrow a été réélu avec 39 % des voix ",
@@ -2897,6 +3599,21 @@
       ]
     },
     {
+      "title": "Un milliardaire français giflé à son procès à Paris pour corruption - Le Sac de chips",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSGtSR25aSXRvN0lNU0pTcXZZMnN6QlFTZmtXeHQ1bjN0cXd0dGZveW83ZlhHeVdIb1BnSktlcFFLYkdNWlYzaEQwNmFfZng4WkZtb2ZPd19EanowRF96cFhQSFRqVnFJaFlmRnpvdUtERWJUcHBIMEZiNnduREJQOExDaVU1YUREZl9aUEVfOE1ySUlLX2dMRTN3MDZkY0JUcEV2TkczR0d5Unc?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSGtSR25aSXRvN0lNU0pTcXZZMnN6QlFTZmtXeHQ1bjN0cXd0dGZveW83ZlhHeVdIb1BnSktlcFFLYkdNWlYzaEQwNmFfZng4WkZtb2ZPd19EanowRF96cFhQSFRqVnFJaFlmRnpvdUtERWJUcHBIMEZiNnduREJQOExDaVU1YUREZl9aUEVfOE1ySUlLX2dMRTN3MDZkY0JUcEV2TkczR0d5Un",
+      "pubDate": 1796677984000,
+      "sourceId": "gn-corruption-fr",
+      "source": "🇫🇷 Corruption · France",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "corruption",
+        "justice"
+      ]
+    },
+    {
       "title": "Ventre d’œuvres à caractère pédopornographique : «Personne ne devrait avoir à surveiller des catalogues d’enchères pour protéger son intimité»",
       "link": "https://www.liberation.fr/culture/ventre-doeuvres-a-caractere-pedopornographique-personne-ne-devrait-avoir-a-surveiller-des-catalogues-dencheres-pour-proteger-son-intimite-20261207_KOY6XIFMHNFYRIIB5HHERL7PRA/",
       "description": "Alors qu’un flou juridique entoure les œuvres d’artistes accusés de violences sexuelles et mettant en scène des mineurs, des associations de défense des droits de l’enfant rencontrent ce mardi 8 décembre le président de la plateforme Drouot pour faire avancer les choses.",
@@ -2927,7 +3644,7 @@
       ]
     },
     {
-      "title": "Vincent Bolloré giflé à son procès pour corruption - Franceinfo",
+      "title": "Vincent Bolloré giflé à son procès pour corruption - franceinfo",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU19PMnlmdERNN1UwRkc0eUxqMFhOVVJ3OHBLbTl5VUlnWjJDM0Q3UG91LUNNT2V0aWVNSGZBSGxoZndtT2VkQktCSUVpcExMOWY1Q0s1SFdxT0x1cmFSZ3c4UXY5M2t2SHc2UnJ1ck5NbjN2RDBPcGY0ZTU3TVpPVkU4cEhKOEhHLXpobkhrRUhxY2ZsUFdWRUZ3OWUzRmQ3cmhYZVlQeXpXTkw5dmJMRHd2NVc?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPU19PMnlmdERNN1UwRkc0eUxqMFhOVVJ3OHBLbTl5VUlnWjJDM0Q3UG91LUNNT2V0aWVNSGZBSGxoZndtT2VkQktCSUVpcExMOWY1Q0s1SFdxT0x1cmFSZ3c4UXY5M2t2SHc2UnJ1ck5NbjN2RDBPcGY0ZTU3TVpPVkU4cEhKOEhHLXpobkhrRUhxY2ZsUFdWRUZ3OWUzRmQ3cmhYZVlQeXpXTk",
       "pubDate": 1796676727000,
@@ -4562,6 +5279,22 @@
       ]
     },
     {
+      "title": "Bolloré en procès pour corruption : les rouages de la Françafrique mis à nu - Revolution Permanente",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNODVXdDJoN3BhblBlZE83QTlJc3Bkd3kyc0lCTWR4QmR2dkR4X3VIZ25KZkpVNGZSWU5nYzRkR2NhS3JKTHhGVHlaSDJLSXJ6WWdVN0RUOFJoV05EUU9UTHktMjN5QU1wVjZkWC1WSXNoRUk3S0NMdE9uSEpxeWFxTWZuZ1pJUWEyc2VodkR4WnZQeVhEMTNxUUlhOEJIbU9KRlM5cV80WDRpTG5fNWfSAbYBQVVfeXFMTkhfam1CeXFsVXRST0xKOC1TaWJrWlR2OVJQNmQzdkpoTkFFRTVQeTRxLU9TdTQwY1g5V2VsZl81QUJFczdRWFl5X3E1eHdweW9MV09tZVM5Nllta2o5Q2psV0lHUHRjd21JZlktQnh1R1JKa3pBQl85YURqWGlvYnlOenJlRWotUTAwQm9zRHUtcS1UUFVKcEFISDd5WTV0RkdZSldDTkRzS0ZwdmhrM0pLaUNXSmc?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNODVXdDJoN3BhblBlZE83QTlJc3Bkd3kyc0lCTWR4QmR2dkR4X3VIZ25KZkpVNGZSWU5nYzRkR2NhS3JKTHhGVHlaSDJLSXJ6WWdVN0RUOFJoV05EUU9UTHktMjN5QU1wVjZkWC1WSXNoRUk3S0NMdE9uSEpxeWFxTWZuZ1pJUWEyc2VodkR4WnZQeVhEMTNxUUlhOEJIbU9KRlM5cV80WDRpTG",
+      "pubDate": 1796630400000,
+      "sourceId": "revpermanente",
+      "source": "Révolution Permanente",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "gauche-radicale",
+      "themes": [
+        "corruption",
+        "justice",
+        "international"
+      ]
+    },
+    {
       "title": "EN DIRECT - Présidentielle 2027 : «C’est un terroriste sur le plan social», Bally Bagayoko charge violemment David Lisnard, qui lui répond",
       "link": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
       "description": "Mélenchon l’arrime à Le Pen, Villepin le dit «ennemi» de l’État, Bayrou prédit le «désordre» : propulsé troisième homme de la présidentielle dans les derniers sondages, David Lisnard a essuyé ce week-end le feu de ses rivaux.",
@@ -5044,7 +5777,7 @@
       ]
     },
     {
-      "title": "Conseils en communication, contrats portuaires... On vous explique pourquoi Vincent Bolloré est jugé à Paris pour corruption au Togo - Franceinfo",
+      "title": "Conseils en communication, contrats portuaires... On vous explique pourquoi Vincent Bolloré est jugé à Paris pour corruption au Togo - franceinfo",
       "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNM1RBUUxTdTRnOTQwVDdmOGp1aExqSFVXWkoxeXp1RGdSemM2aDNJSHBNU1E5T3FlSWIyMVhOOF9RWmhzQ0xUdGlUdDlzQ3gzMlJDSzlCZFRrRDJnc1paeENIQXpFaHVnTTdWRmo5VXIxZUFiS0dKZWtOeHJyWWVkdkFhZnNjOFZkaFZWNGNhZTgyTzJHVVpHeFNZU19IT0RiTTlCSGxQYVdoZnI0cUNhZ3BITWEwOU8zdnBBM2gzWjN6aDhJNlYzZ3JkSXd6bkc4LWFySmxlc3VaRUFJR2F4TVVUM21Tbkp1dDRLTDRmby0zWHR6RDQzZmhKMEZxNGJ5cURpMXg0Zl9IMkVvZkYwTm5hY3kwTEJoQjFFRw?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMinAJBVV95cUxNM1RBUUxTdTRnOTQwVDdmOGp1aExqSFVXWkoxeXp1RGdSemM2aDNJSHBNU1E5T3FlSWIyMVhOOF9RWmhzQ0xUdGlUdDlzQ3gzMlJDSzlCZFRrRDJnc1paeENIQXpFaHVnTTdWRmo5VXIxZUFiS0dKZWtOeHJyWWVkdkFhZnNjOFZkaFZWNGNhZTgyTzJHVVpHeFNZU19IT0RiTTlCSGxQYVdoZn",
       "pubDate": 1796619349000,
@@ -5160,12 +5893,12 @@
     },
     {
       "title": "Le milliardaire français Vincent Bolloré jugé à Paris lundi pour corruption au Togo - tv5monde",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZWF2V2puazFGUFpoV0ZmZENYeURHRXBPaFFBWU9iZ3c5MVFsaGdJeG9ud3NVakZOc2ZJZGJ4S29qcFUtX2NLOTlrTkFRRFZKQTJXdHNFazNLbHczdWVoVGJ6Z0ZmU3p6OUF1eEo4M2xaenpJODF5anYwQU9ldkgxRVR6RmVrWDNfdXVRODd1dDVjUWhMRTJyZVNYNEZlclpXSEFncjFPX2R5eTBYZzN1em56c0NfY1RiNFQtUXBpekRQRC1YcnItSVJFS25aWHZFMDlpUUJ4cw?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZWF2V2puazFGUFpoV0ZmZENYeURHRXBPaFFBWU9iZ3c5MVFsaGdJeG9ud3NVakZOc2ZJZGJ4S29qcFUtX2NLOTlrTkFRRFZKQTJXdHNFazNLbHczdWVoVGJ6Z0ZmU3p6OUF1eEo4M2xaenpJODF5anYwQU9ldkgxRVR6RmVrWDNfdXVRODd1dDVjUWhMRTJyZVNYNEZlclpXSEFncjFPX2R5eT",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYTVfZzRHSVVzLVpPRFM2WndPV0F0MXBxLUdwaExrNE9RWGttTUtoWndjU0pPMWpua3Fjem81TWF6MTlwMlFaeV9EZlE2cC1HN0JqQlNsODNtZ29HTC0xWVU4Nk5SVk9SUWtTRUFqSmtyaHVDMDRjY1dGTmhZcGdLWHMtQ0o3cDNMZGNFUlVqN3FPU3Bmb1AtZU1rZko1dmQtRWJDNWVzRmJ0WW5EQjZybkhlbEgyWl92ejN3Qjd0VjFXN0tKd252NQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYTVfZzRHSVVzLVpPRFM2WndPV0F0MXBxLUdwaExrNE9RWGttTUtoWndjU0pPMWpua3Fjem81TWF6MTlwMlFaeV9EZlE2cC1HN0JqQlNsODNtZ29HTC0xWVU4Nk5SVk9SUWtTRUFqSmtyaHVDMDRjY1dGTmhZcGdLWHMtQ0o3cDNMZGNFUlVqN3FPU3Bmb1AtZU1rZko1dmQtRWJDNWVzRmJ0WW",
       "pubDate": 1796612100000,
-      "sourceId": "gn-corruption-fr",
-      "source": "🇫🇷 Corruption · France",
-      "pays": "FR",
+      "sourceId": "gn-corruption-int",
+      "source": "🌍 Corruption · International",
+      "pays": "INT",
       "langue": "fr",
       "bord": "neutre",
       "themes": [
@@ -5377,20 +6110,6 @@
       ]
     },
     {
-      "title": "Rattrapé par ses affaires africaines, Vincent Bolloré jugé pour corruption - tv5monde",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc1U5OGlOMzREUG1UdW1DMjk0S181ejZLdDBScjhIdFRBVWZxTDdMU2U4Q3Q4b1ExZFYzWjg2OURoY3lyMlZoSXpucWxfcGJPUHRwMm0ySUlIRUkzTHVsS0ZtcnpjMnRHUTMyUHFpMjRQcnVsajRlci1qTlVQeUdvUGEtWkNzVEVlZmUxV1A5OURQekozc2o0d2MzTEE0RDhoX3ZURUtLdzRCWGNXanNLNDgwaW41TTlST3dkZ3N6emlrQWZ5NThB?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQc1U5OGlOMzREUG1UdW1DMjk0S181ejZLdDBScjhIdFRBVWZxTDdMU2U4Q3Q4b1ExZFYzWjg2OURoY3lyMlZoSXpucWxfcGJPUHRwMm0ySUlIRUkzTHVsS0ZtcnpjMnRHUTMyUHFpMjRQcnVsajRlci1qTlVQeUdvUGEtWkNzVEVlZmUxV1A5OURQekozc2o0d2MzTEE0RDhoX3ZURUtLdzRCWG",
-      "pubDate": 1796594460000,
-      "sourceId": "gn-corruption-int",
-      "source": "🌍 Corruption · International",
-      "pays": "INT",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "corruption"
-      ]
-    },
-    {
       "title": "Ouverture du procès pour corruption de Vincent Bolloré, giflé à son arrivée au tribunal - tv5monde",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLUk0bF9KRUVQSUNxek9aM0c2MUxpZDRzWm1OZHQyelVwOUJEc1VIYnNLNnBiQXpjdXIwR3dEdGVzMUZyWEZHOUZiem5oenlmMXR0ODZQb3p1MHhRN1JlY3hodU5hcVQxV3g3UWExVUNSb1RWTEdpNl9zM3dtbmJmeVFtWTFVVjNseGVpUTdzVTZqblZjdTh2SE8zRG5vZGI1TjByV0o4NUpldXZRZ1RqMmRvVkZBMGtWVV8wUW95MUtuR1pDSXhFOXlMaTlVdw?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQLUk0bF9KRUVQSUNxek9aM0c2MUxpZDRzWm1OZHQyelVwOUJEc1VIYnNLNnBiQXpjdXIwR3dEdGVzMUZyWEZHOUZiem5oenlmMXR0ODZQb3p1MHhRN1JlY3hodU5hcVQxV3g3UWExVUNSb1RWTEdpNl9zM3dtbmJmeVFtWTFVVjNseGVpUTdzVTZqblZjdTh2SE8zRG5vZGI1TjByV0o4NUpldX",
@@ -5402,6 +6121,20 @@
       "bord": "neutre",
       "themes": [
         "justice",
+        "corruption"
+      ]
+    },
+    {
+      "title": "Rattrapé par ses affaires africaines, Vincent Bolloré jugé pour corruption - tv5monde",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc1U5OGlOMzREUG1UdW1DMjk0S181ejZLdDBScjhIdFRBVWZxTDdMU2U4Q3Q4b1ExZFYzWjg2OURoY3lyMlZoSXpucWxfcGJPUHRwMm0ySUlIRUkzTHVsS0ZtcnpjMnRHUTMyUHFpMjRQcnVsajRlci1qTlVQeUdvUGEtWkNzVEVlZmUxV1A5OURQekozc2o0d2MzTEE0RDhoX3ZURUtLdzRCWGNXanNLNDgwaW41TTlST3dkZ3N6emlrQWZ5NThB?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQc1U5OGlOMzREUG1UdW1DMjk0S181ejZLdDBScjhIdFRBVWZxTDdMU2U4Q3Q4b1ExZFYzWjg2OURoY3lyMlZoSXpucWxfcGJPUHRwMm0ySUlIRUkzTHVsS0ZtcnpjMnRHUTMyUHFpMjRQcnVsajRlci1qTlVQeUdvUGEtWkNzVEVlZmUxV1A5OURQekozc2o0d2MzTEE0RDhoX3ZURUtLdzRCWG",
+      "pubDate": 1796594460000,
+      "sourceId": "gn-corruption-int",
+      "source": "🌍 Corruption · International",
+      "pays": "INT",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
         "corruption"
       ]
     },
@@ -5570,7 +6303,7 @@
       ]
     },
     {
-      "title": "TRANSPARENCE. Nos précisions sur le travail de \"Complément d’enquête\" - franceinfo",
+      "title": "TRANSPARENCE. Nos précisions sur le travail de \"Complément d’enquête\" - Franceinfo",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd2d0R0NhdkFCdGRqZWprY3I2SUdkOW11TkJoMnQ1YVRFRmMtaFlWb0t1QmZydjN0Rlk4OFB4S3JnQnlULUMyS2JuUTJFdG56WE9vZDVqWUNrVkhhcTBLX196MndOTnJLR1pDUVZRSnRuR0U2dUdBN2xKSTlZNm1vUkU4NUtITzgtdEdkVG1TOUxNYzBRenZNU3plSXBCNWdmNVJwQWxYYVhCMGN0QzJraGt3MTVONnM1RTZhaUF0ZWpEamlxLWM3ZTVpWGhIdDBYYW1jSnlvNGpsak43Y3c?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd2d0R0NhdkFCdGRqZWprY3I2SUdkOW11TkJoMnQ1YVRFRmMtaFlWb0t1QmZydjN0Rlk4OFB4S3JnQnlULUMyS2JuUTJFdG56WE9vZDVqWUNrVkhhcTBLX196MndOTnJLR1pDUVZRSnRuR0U2dUdBN2xKSTlZNm1vUkU4NUtITzgtdEdkVG1TOUxNYzBRenZNU3plSXBCNWdmNVJwQWxYYVhCMG",
       "pubDate": 1796588479000,
@@ -6911,11 +7644,11 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVkdjenpiRVBaUFBwRzBmYkhDNk1leEdvRTV2RDFlZlF0TXphY0J1c0VacGU2UnZKR2hWSkM5SFlPOWtvQjR5UmdZbjBiOEVzM2s1cHNkdUlBaGtmS0IyaFU1NTdNVHZGYjc3YXRKbWd2NGVuQVF2NkNYUmtnMnNfcHR3bzBaZzcwTk0teXlaMzM4bVFWUThqUldmbEdCUnVMdHFUV19wU1RZUXpW?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQVkdjenpiRVBaUFBwRzBmYkhDNk1leEdvRTV2RDFlZlF0TXphY0J1c0VacGU2UnZKR2hWSkM5SFlPOWtvQjR5UmdZbjBiOEVzM2s1cHNkdUlBaGtmS0IyaFU1NTdNVHZGYjc3YXRKbWd2NGVuQVF2NkNYUmtnMnNfcHR3bzBaZzcwTk0teXlaMzM4bVFWUThqUldmbEdCUnVMdHFUV19wU1RZUX",
       "pubDate": 1796546927000,
-      "sourceId": "atlantico",
-      "source": "Atlantico",
+      "sourceId": "gn-democratie-fr",
+      "source": "🇫🇷 Démocratie · France",
       "pays": "FR",
       "langue": "fr",
-      "bord": "droite",
+      "bord": "neutre",
       "themes": [
         "democratie",
         "economie"
@@ -6934,6 +7667,20 @@
       "themes": [
         "luttes-sociales",
         "economie"
+      ]
+    },
+    {
+      "title": "Affaire Raphaël Arnault: C’est l’Assemblée nationale ou le Far West? - Causeur",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNUlXeEE2UzN4c1FBMEthNmZta3NINUc2NFVBUU5wUTFWeWZybzZjeEVMOHJpTDFSMFBvUHlYSDMwa19qVDBSamZ2UTNfR1EtbnBtd2dXMDRBT1JJMW1JUmREMHl0TjRXS3NMWENERWc4RGR5ZjdCMm1RUk00REFqMjBQYUZfVEF0UXEzNi1KY01aTmVJLU1PMXl3?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNNUlXeEE2UzN4c1FBMEthNmZta3NINUc2NFVBUU5wUTFWeWZybzZjeEVMOHJpTDFSMFBvUHlYSDMwa19qVDBSamZ2UTNfR1EtbnBtd2dXMDRBT1JJMW1JUmREMHl0TjRXS3NMWENERWc4RGR5ZjdCMm1RUk00REFqMjBQYUZfVEF0UXEzNi1KY01aTmVJLU1PMXl3?oc=5\" target=\"_blank\"",
+      "pubDate": 1796544000000,
+      "sourceId": "causeur",
+      "source": "Causeur",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "droite",
+      "themes": [
+        "democratie"
       ]
     },
     {
@@ -7533,7 +8280,7 @@
       ]
     },
     {
-      "title": "La grève des remorqueurs est reconduite dans les ports français, des navires commerciaux toujours bloqués - franceinfo",
+      "title": "La grève des remorqueurs est reconduite dans les ports français, des navires commerciaux toujours bloqués - Franceinfo",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPR2xoalR1TExzdzgwWHdmTzNHWXhLWXZOc2xUVXdQWlVoYTBteWd3cGgxUGFkdEMwS0dXZnlfRDIyZWRXUDJlV0stU1BWZDktaVpKbWNBaGd1ZkVZUFhia011Q29XQmpldGRLVzFmYlotT29CbGhCV05BZVlDb0prVDJBR3B6Sjh5M0lsZmt2ZmZLWXhDM250cUtfN1VTeXl1QlZNa25FdHRYRzFDMkFmRWFNY1JxTkM3U1p2UHJicElKMGZYZGlYMmFUelZ5ZVAzN242Nl96TUNqQU9BOHE3aURKeV94SUMtNEoyM0VnOA?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxPR2xoalR1TExzdzgwWHdmTzNHWXhLWXZOc2xUVXdQWlVoYTBteWd3cGgxUGFkdEMwS0dXZnlfRDIyZWRXUDJlV0stU1BWZDktaVpKbWNBaGd1ZkVZUFhia011Q29XQmpldGRLVzFmYlotT29CbGhCV05BZVlDb0prVDJBR3B6Sjh5M0lsZmt2ZmZLWXhDM250cUtfN1VTeXl1QlZNa25FdHRYRz",
       "pubDate": 1796493464000,
@@ -9704,6 +10451,21 @@
       "bord": "neutre",
       "themes": [
         "democratie"
+      ]
+    },
+    {
+      "title": "Enquête pour corruption au SPF Justice - Le CD&V suspend Daisy Vervenne de la présidence de sa section de Courtrai - La Libre.be",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPMkd2SWtVSUtwM0ZMa2Itd05kMVZ1ZWxCdWw2U2oxR3VuaDBDVXBmT2lESE1hTW5nbUdwTTh4OWxFem00bXpxWWQ2UklKMkhvZlFWWjFIT0cySDFqSzZMWVFHZ01mZlpPX054Z0dMYk1Gd056VUZ4WGZKWWo1eUF4UHFVcTFUYm5mVUx1cjd2eDJ3VDNVMVlLZlJ2eUtJZ2FFNEJTMy1PenNKakd5V2RSVnpzTzlLYmk2MGg5UF9TUzZsV3VyRE9TZmVudGZWSmprUkdTaFNKYTdYWXl2cFB2Q29VLWJkX0hObm1pdkhSQWtPNjRkcE1EMW1FMEI3TlpSN0dXYTlOekJSV21wNmg1dnROUXFVLXdMUFNvZg?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAJBVV95cUxPMkd2SWtVSUtwM0ZMa2Itd05kMVZ1ZWxCdWw2U2oxR3VuaDBDVXBmT2lESE1hTW5nbUdwTTh4OWxFem00bXpxWWQ2UklKMkhvZlFWWjFIT0cySDFqSzZMWVFHZ01mZlpPX054Z0dMYk1Gd056VUZ4WGZKWWo1eUF4UHFVcTFUYm5mVUx1cjd2eDJ3VDNVMVlLZlJ2eUtJZ2FFNEJTMy1PenNKak",
+      "pubDate": 1796404440000,
+      "sourceId": "gn-corruption-be",
+      "source": "🇧🇪 Corruption · Belgique",
+      "pays": "BE",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "corruption",
+        "justice"
       ]
     },
     {
@@ -14485,7 +15247,7 @@
       ]
     },
     {
-      "title": "En grève illimitée, les remorqueurs du port de Saint-Nazaire s'opposent à une décision européenne - franceinfo",
+      "title": "En grève illimitée, les remorqueurs du port de Saint-Nazaire s'opposent à une décision européenne - Franceinfo",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWWh3X0N6bzEzeTJZQWNIdDFNZjlVbjZKSW9BTHltdG1xZDhFX1hPZWZZcUdxYjlaX1QtUnl5bW5ZazVUZ3FiYUJ2Ti14ZmN1MkRrV0tSaGFLV2FadmYzVFNaME9leUlzeEpRa242aDNHNFRTU3o1c0Z3bnUxeGJDZEVxeUlrcXdzSUN4OEZUVXJ3a2pqdTFhTWVBcVEtcUwxQWtZdDlVaTh2dWVpR2FMSjktek5FbFoyV1g0VGtVd3gzUkNqbzlzSHZhQUc0X2IwUnhsbnp0ZTBsQzNKeTc0X3FEYUw5dkgw?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWWh3X0N6bzEzeTJZQWNIdDFNZjlVbjZKSW9BTHltdG1xZDhFX1hPZWZZcUdxYjlaX1QtUnl5bW5ZazVUZ3FiYUJ2Ti14ZmN1MkRrV0tSaGFLV2FadmYzVFNaME9leUlzeEpRa242aDNHNFRTU3o1c0Z3bnUxeGJDZEVxeUlrcXdzSUN4OEZUVXJ3a2pqdTFhTWVBcVEtcUwxQWtZdDlVaTh2dW",
       "pubDate": 1796228700000,
@@ -17139,7 +17901,7 @@
       ]
     },
     {
-      "title": "Mobilisation du 1er décembre : 48 000 personnes ont manifesté en France, selon le ministère de l'Intérieur, la CGT en revendique 100 000 - franceinfo",
+      "title": "Mobilisation du 1er décembre : 48 000 personnes ont manifesté en France, selon le ministère de l'Intérieur, la CGT en revendique 100 000 - Franceinfo",
       "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOUjNDZGRpRXEtbG9wUjFKTjFNdGd0SV93aUh0cEkweEFKUTFrTU5pVkdYNzdYSnp6LVpCZ1hOWERpY0VYREM2bXFmbFZWTVJ3aldyTHhuRVJhenVKOG1wQmVrOW92SmdWT08zOVktc2hyMXdGLWJwMUx3SEpQMl91T0l2WWc5RHo0NTJOZ0I0VkJXeHFNdzFEamhjd1poQXRGdjh4d1RQSk1uRlNEMXlYOHZ6c3l5ci1tVkhxZWt0UndNT2VEVEg5c1pycGVrNGNNZHFvUmx4aDFhaTBmX1RSY25TZDZlR3lFOFoyQXJXZVB3OTE0dG1NM0dpbTdYQ3VLelVYTERwTTFKNjl1RmlGQTZJTEY?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMilAJBVV95cUxOUjNDZGRpRXEtbG9wUjFKTjFNdGd0SV93aUh0cEkweEFKUTFrTU5pVkdYNzdYSnp6LVpCZ1hOWERpY0VYREM2bXFmbFZWTVJ3aldyTHhuRVJhenVKOG1wQmVrOW92SmdWT08zOVktc2hyMXdGLWJwMUx3SEpQMl91T0l2WWc5RHo0NTJOZ0I0VkJXeHFNdzFEamhjd1poQXRGdjh4d1RQSk1uRl",
       "pubDate": 1796107255000,
@@ -18156,21 +18918,6 @@
       ]
     },
     {
-      "title": "Grève du 1ᵉʳ décembre : revendications, ampleur à prévoir et conséquence dans les transports… Ce qu’il faut savoir de cette nouvelle journée de manifestations - Le Monde.fr",
-      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOaDMtY3k0bGdRQlV0bGZiT3ZSZ1JVZ1R2UWVyM2Fyd1JUSS1vSWJwLU12OGNoR01BMk1yLTd4aTlBcUtVOUlaOU5PbFlaRkR6dmNIcGt3RXR1d2RJaHplSlhnRFBGWjZleVpwRXgwZkpOMVJJam1WUjNhZWNKY1lTMjJqWm9wNjd1a1NLU0RDOUV1d05sQ3N2X0ZrcXd5X09vX1NIUUFzOTNsX29qQ3p1UzYxZUZ0Vmcyei0wLV8xX0JQMHM5N0JFR2NZVjctaHE1N2xBczdfTHFhT01uSUFRelV2MHlaQkJmYjA2c2JuS1poeTZpWlNrLUoxTVRCbU9MS2lDMXJIa0N3V0tIczk2SFh0NDZLMmJQcFRDZ0JlR21fRGVEeUhsOHQ2czJYLUNJWDdOeXRhaXk0WVcwQnB4UW1ZWTlDMXNFTE91UjJJY1I3NjRGRFZCbTFR?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2gJBVV95cUxOaDMtY3k0bGdRQlV0bGZiT3ZSZ1JVZ1R2UWVyM2Fyd1JUSS1vSWJwLU12OGNoR01BMk1yLTd4aTlBcUtVOUlaOU5PbFlaRkR6dmNIcGt3RXR1d2RJaHplSlhnRFBGWjZleVpwRXgwZkpOMVJJam1WUjNhZWNKY1lTMjJqWm9wNjd1a1NLU0RDOUV1d05sQ3N2X0ZrcXd5X09vX1NIUUFzOTNsX2",
-      "pubDate": 1796060229000,
-      "sourceId": "gn-luttes-int",
-      "source": "🌍 Luttes sociales · International",
-      "pays": "INT",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "luttes-sociales",
-        "international"
-      ]
-    },
-    {
       "title": "Mobilisation sociale du 1ᵉʳ décembre : revendications, ampleur à prévoir et conséquence dans les transports… Ce qu’il faut savoir de cette nouvelle journée de manifestations",
       "link": "https://www.lemonde.fr/politique/article/2026/11/30/mobilisation-sociale-du-1-decembre-revendications-ampleur-a-prevoir-et-consequence-sur-les-transports-ce-qu-il-faut-savoir-de-cette-nouvelle-journee-de-manifestations_6816671_823448.html",
       "description": "Cette nouvelle journée de mobilisation des fonctionnaires et salariés pour de meilleurs salaires n’aura a priori « pas d’impact » sur le trafic SNCF et RATP, ont assuré dimanche les deux transporteurs.",
@@ -18573,21 +19320,6 @@
       ]
     },
     {
-      "title": "Pourquoi Nicolas Sarkozy échappe à une condamnation pour corruption dans l’affaire libyenne - Le HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZHV2WkZZaWhBMmxNQkZQYmx5OXVINENnSzA0UWh3YXlUWm93Q0RuaWc5Zkd0akp2UlBZR3FDQmNRbXVoX0pNVGFDWkh2N0E1S1ZKSUQ1YVgzUkFGRW10Y3EwbGlLQjZ2NWVPTEdMaWFHSklfaHhrZVk3cGVsRXg0VUdQbERacU5lUXhOamxRQ3psOEpVZmhzT3VzWHdMZkZYRENmOXo0elI2MWUxUkprcC1Wbi1YNy1KRnpkQ0EzLU14U0tZaUdVXzZoTVBiSmZxN1pMSThxN0tDeUpMakZENEFzZm9XQQ?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZHV2WkZZaWhBMmxNQkZQYmx5OXVINENnSzA0UWh3YXlUWm93Q0RuaWc5Zkd0akp2UlBZR3FDQmNRbXVoX0pNVGFDWkh2N0E1S1ZKSUQ1YVgzUkFGRW10Y3EwbGlLQjZ2NWVPTEdMaWFHSklfaHhrZVk3cGVsRXg0VUdQbERacU5lUXhOamxRQ3psOEpVZmhzT3VzWHdMZkZYRENmOXo0elI2MW",
-      "pubDate": 1796051785000,
-      "sourceId": "gn-corruption-fr",
-      "source": "🇫🇷 Corruption · France",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "corruption",
-        "justice"
-      ]
-    },
-    {
       "title": "Le premier ministre de l’Espagne Pedro Sánchez démissionne après sa défaite électorale",
       "link": "https://www.ledevoir.com/monde/europe/1028744/premier-ministre-espagne-pedro-sanchez-demissionne-apres-defaite-electorale",
       "description": "Le prochain gouvernement espagnol devrait inclure un parti d’extrême droite nationaliste.",
@@ -18806,20 +19538,6 @@
       ]
     },
     {
-      "title": "Groupe ADP : Roissy et Orly sous la menace d’une grève pour les départs de Noël - L'Echo touristique",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeFhJaDFSMGNiblhoZ1REYmM0ek5SMS14OW03WXgtT2ZLMjB5V250enJpQ1lvWnV5bk9xYU5QQUYtLVdrNlpQRFY3VVlCR2paM2lCeXJHY3cxS2pWazlLcFZNYmlPTi1MMjNOOUZDTzQyOWdlSVF6c3phVkh3Sm1NTl9tVWVFT3d1V3Z3YXE1TVpISFktMzJjZXRjS2IwWXdKeFA4anNBd0xVQktjVTA5T05ETHpjWk5iUjVncg?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPeFhJaDFSMGNiblhoZ1REYmM0ek5SMS14OW03WXgtT2ZLMjB5V250enJpQ1lvWnV5bk9xYU5QQUYtLVdrNlpQRFY3VVlCR2paM2lCeXJHY3cxS2pWazlLcFZNYmlPTi1MMjNOOUZDTzQyOWdlSVF6c3phVkh3Sm1NTl9tVWVFT3d1V3Z3YXE1TVpISFktMzJjZXRjS2IwWXdKeFA4anNBd0xVQk",
-      "pubDate": 1796040007000,
-      "sourceId": "gn-luttes-fr",
-      "source": "🇫🇷 Luttes sociales · France",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "luttes-sociales"
-      ]
-    },
-    {
       "title": "En Turquie, les lendemains amers de la COP31 sur le climat ; l’opposition dénonce « un fiasco complet »",
       "link": "https://www.lemonde.fr/planete/article/2026/11/30/en-turquie-les-lendemains-amers-de-la-cop31-sur-le-climat-l-opposition-denonce-un-fiasco-complet_6816629_3244.html",
       "description": "Une semaine après la fin de la conférence internationale sur le climat d’Antalya, qui s’est conclue sans accord, les critiques d’ONG turques et de partis d’opposition se multiplient contre le gouvernement. Le coût de l’événement est aussi montré du doigt.",
@@ -18993,6 +19711,21 @@
       ]
     },
     {
+      "title": "Pourquoi Nicolas Sarkozy échappe à une condamnation pour corruption dans l’affaire libyenne - Le HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZHV2WkZZaWhBMmxNQkZQYmx5OXVINENnSzA0UWh3YXlUWm93Q0RuaWc5Zkd0akp2UlBZR3FDQmNRbXVoX0pNVGFDWkh2N0E1S1ZKSUQ1YVgzUkFGRW10Y3EwbGlLQjZ2NWVPTEdMaWFHSklfaHhrZVk3cGVsRXg0VUdQbERacU5lUXhOamxRQ3psOEpVZmhzT3VzWHdMZkZYRENmOXo0elI2MWUxUkprcC1Wbi1YNy1KRnpkQ0EzLU14U0tZaUdVXzZoTVBiSmZxN1pMSThxN0tDeUpMakZENEFzZm9XQQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZHV2WkZZaWhBMmxNQkZQYmx5OXVINENnSzA0UWh3YXlUWm93Q0RuaWc5Zkd0akp2UlBZR3FDQmNRbXVoX0pNVGFDWkh2N0E1S1ZKSUQ1YVgzUkFGRW10Y3EwbGlLQjZ2NWVPTEdMaWFHSklfaHhrZVk3cGVsRXg0VUdQbERacU5lUXhOamxRQ3psOEpVZmhzT3VzWHdMZkZYRENmOXo0elI2MW",
+      "pubDate": 1796025600000,
+      "sourceId": "gn-corruption-fr",
+      "source": "🇫🇷 Corruption · France",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "corruption",
+        "justice"
+      ]
+    },
+    {
       "title": "Grève du mardi 1ᵉʳ décembre : manifestations, parcours… A quoi faut-il s’attendre ? - Le Nouvel Obs",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdGpjSGpqYzhZcjc0Ymh6RmtwUHFkb3NKaDFSQnpFakxoYUJCVkVtT0ZWYU51QUJqNVJLemJGa3hsc0RTUVphLXpYak5sRWQxTXN0d3c4Ry1nZWdydklYMGp2V0IyVzVaV3AtSTJPQnJ2Z1ZsUWdRNm5VTGptZ1EwX1dXeXgtRU9MZlFZMk5wUTJkMHZORTJFbUZLNV9LSDRZSWJrYVpoVkkwN2d1ZU05OEhRLUdLbmlOTVpvWmQ4ajJNODhoTEkxUmlSQko?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQdGpjSGpqYzhZcjc0Ymh6RmtwUHFkb3NKaDFSQnpFakxoYUJCVkVtT0ZWYU51QUJqNVJLemJGa3hsc0RTUVphLXpYak5sRWQxTXN0d3c4Ry1nZWdydklYMGp2V0IyVzVaV3AtSTJPQnJ2Z1ZsUWdRNm5VTGptZ1EwX1dXeXgtRU9MZlFZMk5wUTJkMHZORTJFbUZLNV9LSDRZSWJrYVpoVkkwN2",
@@ -19004,6 +19737,35 @@
       "bord": "neutre",
       "themes": [
         "luttes-sociales"
+      ]
+    },
+    {
+      "title": "Groupe ADP : Roissy et Orly sous la menace d’une grève pour les départs de Noël - L'Echo touristique",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeFhJaDFSMGNiblhoZ1REYmM0ek5SMS14OW03WXgtT2ZLMjB5V250enJpQ1lvWnV5bk9xYU5QQUYtLVdrNlpQRFY3VVlCR2paM2lCeXJHY3cxS2pWazlLcFZNYmlPTi1MMjNOOUZDTzQyOWdlSVF6c3phVkh3Sm1NTl9tVWVFT3d1V3Z3YXE1TVpISFktMzJjZXRjS2IwWXdKeFA4anNBd0xVQktjVTA5T05ETHpjWk5iUjVncg?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPeFhJaDFSMGNiblhoZ1REYmM0ek5SMS14OW03WXgtT2ZLMjB5V250enJpQ1lvWnV5bk9xYU5QQUYtLVdrNlpQRFY3VVlCR2paM2lCeXJHY3cxS2pWazlLcFZNYmlPTi1MMjNOOUZDTzQyOWdlSVF6c3phVkh3Sm1NTl9tVWVFT3d1V3Z3YXE1TVpISFktMzJjZXRjS2IwWXdKeFA4anNBd0xVQk",
+      "pubDate": 1796025600000,
+      "sourceId": "gn-luttes-fr",
+      "source": "🇫🇷 Luttes sociales · France",
+      "pays": "FR",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "luttes-sociales"
+      ]
+    },
+    {
+      "title": "Grève du 1ᵉʳ décembre : revendications, ampleur à prévoir et conséquence dans les transports… Ce qu’il faut savoir de cette nouvelle journée de manifestations - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOaDMtY3k0bGdRQlV0bGZiT3ZSZ1JVZ1R2UWVyM2Fyd1JUSS1vSWJwLU12OGNoR01BMk1yLTd4aTlBcUtVOUlaOU5PbFlaRkR6dmNIcGt3RXR1d2RJaHplSlhnRFBGWjZleVpwRXgwZkpOMVJJam1WUjNhZWNKY1lTMjJqWm9wNjd1a1NLU0RDOUV1d05sQ3N2X0ZrcXd5X09vX1NIUUFzOTNsX29qQ3p1UzYxZUZ0Vmcyei0wLV8xX0JQMHM5N0JFR2NZVjctaHE1N2xBczdfTHFhT01uSUFRelV2MHlaQkJmYjA2c2JuS1poeTZpWlNrLUoxTVRCbU9MS2lDMXJIa0N3V0tIczk2SFh0NDZLMmJQcFRDZ0JlR21fRGVEeUhsOHQ2czJYLUNJWDdOeXRhaXk0WVcwQnB4UW1ZWTlDMXNFTE91UjJJY1I3NjRGRFZCbTFR?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2gJBVV95cUxOaDMtY3k0bGdRQlV0bGZiT3ZSZ1JVZ1R2UWVyM2Fyd1JUSS1vSWJwLU12OGNoR01BMk1yLTd4aTlBcUtVOUlaOU5PbFlaRkR6dmNIcGt3RXR1d2RJaHplSlhnRFBGWjZleVpwRXgwZkpOMVJJam1WUjNhZWNKY1lTMjJqWm9wNjd1a1NLU0RDOUV1d05sQ3N2X0ZrcXd5X09vX1NIUUFzOTNsX2",
+      "pubDate": 1796025600000,
+      "sourceId": "gn-luttes-int",
+      "source": "🌍 Luttes sociales · International",
+      "pays": "INT",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "luttes-sociales",
+        "international"
       ]
     },
     {
@@ -23563,20 +24325,6 @@
       ]
     },
     {
-      "title": "Aéroports de Paris : deux syndicats appellent à la grève au début des vacances de Noël - France 3 Régions",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVXhteGYydDV4X3J1TlZoNm1LT1pUSWIwTXJUQ082VTQtQzhnYjJSOG8xWHlmSENRT3BGUklSUDhfRW1KYjBqeXJBWmlTaFNGdkhYNzV6OHFYM0JmTDVpRXRRQ0lnWWdDM29ac3NlbXBLOGZzQk12TjZuX2l4WGw0V2E5ZFJLcklNemtxbTRKUmdHQUQ4TmVTRFkxX3AxYjBaZXlnUFBCS1NNNWtFcU0za2owZ0VPVlp1NE5aSjBfTGxTd2h4RVdPVUpGeEVrc3VSaFlPQThCQTA5TDNuYlBESGRsUFBsa19kWGdMT3ZhdmJldHM?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVXhteGYydDV4X3J1TlZoNm1LT1pUSWIwTXJUQ082VTQtQzhnYjJSOG8xWHlmSENRT3BGUklSUDhfRW1KYjBqeXJBWmlTaFNGdkhYNzV6OHFYM0JmTDVpRXRRQ0lnWWdDM29ac3NlbXBLOGZzQk12TjZuX2l4WGw0V2E5ZFJLcklNemtxbTRKUmdHQUQ4TmVTRFkxX3AxYjBaZXlnUFBCS1NNNW",
-      "pubDate": 1795852800000,
-      "sourceId": "gn-luttes-fr",
-      "source": "🇫🇷 Luttes sociales · France",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "luttes-sociales"
-      ]
-    },
-    {
       "title": "Restructuration chez UPS : les travailleurs approuvent un accord social, les blocages sont levés - RTL Info",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSFNDNUVGa3k2cE53dEE0VkRrVzV0NTlZRWptWF8xTW5XTjdrMHIzcGdEWERuNGlwUlBsczRUN1RiV2FhRWQwbkdtU0ZLbFlGRXN2NG8tUE8tbENVRTN6b3F0eF9nY211aUprWHBuMEJfMFI0REZmZENPRVlYNDQwZGVsZjROWEVfam15bUJiV1lFTUwxem91TE1pX08yWUR2YmFmcE9Jc3NXc0M2eXpITXRCX044aVUyZlZwSHpKejVYMXQ0TmNJYUFhMFNmdnVHMko4U3Fybw?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSFNDNUVGa3k2cE53dEE0VkRrVzV0NTlZRWptWF8xTW5XTjdrMHIzcGdEWERuNGlwUlBsczRUN1RiV2FhRWQwbkdtU0ZLbFlGRXN2NG8tUE8tbENVRTN6b3F0eF9nY211aUprWHBuMEJfMFI0REZmZENPRVlYNDQwZGVsZjROWEVfam15bUJiV1lFTUwxem91TE1pX08yWUR2YmFmcE9Jc3NXc0",
@@ -23584,6 +24332,20 @@
       "sourceId": "gn-luttes-be",
       "source": "🇧🇪 Luttes sociales · Belgique",
       "pays": "BE",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "luttes-sociales"
+      ]
+    },
+    {
+      "title": "Aéroports de Paris : deux syndicats appellent à la grève au début des vacances de Noël - France 3 Régions",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVXhteGYydDV4X3J1TlZoNm1LT1pUSWIwTXJUQ082VTQtQzhnYjJSOG8xWHlmSENRT3BGUklSUDhfRW1KYjBqeXJBWmlTaFNGdkhYNzV6OHFYM0JmTDVpRXRRQ0lnWWdDM29ac3NlbXBLOGZzQk12TjZuX2l4WGw0V2E5ZFJLcklNemtxbTRKUmdHQUQ4TmVTRFkxX3AxYjBaZXlnUFBCS1NNNWtFcU0za2owZ0VPVlp1NE5aSjBfTGxTd2h4RVdPVUpGeEVrc3VSaFlPQThCQTA5TDNuYlBESGRsUFBsa19kWGdMT3ZhdmJldHM?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVXhteGYydDV4X3J1TlZoNm1LT1pUSWIwTXJUQ082VTQtQzhnYjJSOG8xWHlmSENRT3BGUklSUDhfRW1KYjBqeXJBWmlTaFNGdkhYNzV6OHFYM0JmTDVpRXRRQ0lnWWdDM29ac3NlbXBLOGZzQk12TjZuX2l4WGw0V2E5ZFJLcklNemtxbTRKUmdHQUQ4TmVTRFkxX3AxYjBaZXlnUFBCS1NNNW",
+      "pubDate": 1795852800000,
+      "sourceId": "gn-luttes-fr",
+      "source": "🇫🇷 Luttes sociales · France",
+      "pays": "FR",
       "langue": "fr",
       "bord": "neutre",
       "themes": [
@@ -31099,6 +31861,20 @@
       ]
     },
     {
+      "title": "Grève UPS Belgique en plein Black Friday, Cyber Monday et Saint-Nicolas... au-delà des centaines de milliers de colis qui s’accumulent, le combat de 525 travailleurs pour leur emploi - RTBF",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQVVJIMW9rZmw1eHhxc0R3ZEg1TkRDSVA3a3ZqbVRoSVVLSXdqNVBnVHFSYlpDZ0dvUm1zRTRHUnNUejdpYnVlZjRNWE9EazZHNHRueVN3Q3JETnRGNG93M3pJLWlSN2NSZEdKZW5JVEpNbXh0OVhnSVBZOGx0b25EQUpFU0pzQ3NnMTh3V0hwUlYyM1gxSkVtcnNDaEs3NWJranEzclZxOVNVRFBUYnhTQ2NMQ0hwSjZ1VVVJRzlrQVNYWUVmdEJhRERQWnM4S2laTkJuZXZfdUZkYktKMnRyMmpCOUJaMlB0cXN3ODNJVU9NX3ZTMkUyMDlnWFB6NFhlbkNoRnJpaWlnV1J4aDJkYmxvVmIyZ2dYWWpBUWgtMkZranl2bXl6d1lXS01xUQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirgJBVV95cUxQVVJIMW9rZmw1eHhxc0R3ZEg1TkRDSVA3a3ZqbVRoSVVLSXdqNVBnVHFSYlpDZ0dvUm1zRTRHUnNUejdpYnVlZjRNWE9EazZHNHRueVN3Q3JETnRGNG93M3pJLWlSN2NSZEdKZW5JVEpNbXh0OVhnSVBZOGx0b25EQUpFU0pzQ3NnMTh3V0hwUlYyM1gxSkVtcnNDaEs3NWJranEzclZxOVNVRF",
+      "pubDate": 1795593600000,
+      "sourceId": "gn-luttes-be",
+      "source": "🇧🇪 Luttes sociales · Belgique",
+      "pays": "BE",
+      "langue": "fr",
+      "bord": "neutre",
+      "themes": [
+        "luttes-sociales"
+      ]
+    },
+    {
       "title": "Votre colis est bloqué à cause de la grève chez UPS ? Voici vos droits - Testachats",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa1FZaWUxV2lNaURGYWs5ekRnSkRsQmx2TklJS1EydXlVSDRvVDN6M0NrZEdlbGI5RXhJMVlNanpCdGRpNVpPbXVGTHN3NEVGbGdtbWxwRU54ZGd1VXotdHBBd2ZLQjYwMFVnS0M1eUdlbDN2QUdsRUlHYllLMVdGdTl0Y05la09Tbm1qR2Q2a0pfTm03WlJ2YWQ3djBPUDhVRGYySTZJMHg?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa1FZaWUxV2lNaURGYWs5ekRnSkRsQmx2TklJS1EydXlVSDRvVDN6M0NrZEdlbGI5RXhJMVlNanpCdGRpNVpPbXVGTHN3NEVGbGdtbWxwRU54ZGd1VXotdHBBd2ZLQjYwMFVnS0M1eUdlbDN2QUdsRUlHYllLMVdGdTl0Y05la09Tbm1qR2Q2a0pfTm03WlJ2YWQ3djBPUDhVRGYySTZJMHg?oc",
@@ -31128,20 +31904,6 @@
       ]
     },
     {
-      "title": "Trafic Eurostar perturbé par une grève surprise : un train annulé, d’autres retardés au départ de Bruxelles-Midi - RTBF",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbVdYeUd4UzZxTXlpd3FvT2l1UFBzRVAyTW5wdU55ai1aNjdyRERNeWU1T1c2cXNJM3hqV2xnZ2tHbVhIb0J5OU1oRGl0bV9EZ20yWGtvczBGbVltSlJGUFV1bWRVaE1oVUc1Nl91WnJ6MDdMSFVMTzE2RkFuMUxSOVU2U3U1NFUzZkJIaDBtdUlOM1p6V1cyNUgxRE5kdnhwMUZOemdLNTRQVzJGUTdzRHVwVGhDY2FMUVl2Ym5KdU1SNFVUOFhtNzFBMXhCQ28?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPbVdYeUd4UzZxTXlpd3FvT2l1UFBzRVAyTW5wdU55ai1aNjdyRERNeWU1T1c2cXNJM3hqV2xnZ2tHbVhIb0J5OU1oRGl0bV9EZ20yWGtvczBGbVltSlJGUFV1bWRVaE1oVUc1Nl91WnJ6MDdMSFVMTzE2RkFuMUxSOVU2U3U1NFUzZkJIaDBtdUlOM1p6V1cyNUgxRE5kdnhwMUZOemdLNTRQVz",
-      "pubDate": 1795593600000,
-      "sourceId": "gn-luttes-be",
-      "source": "🇧🇪 Luttes sociales · Belgique",
-      "pays": "BE",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "luttes-sociales"
-      ]
-    },
-    {
       "title": "La moitié des chèques au Trésor public bloquée depuis quarante jours en raison de la grève de quatre agents - Le Monde.fr",
       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNc0NjUk5CbVJMeUxSb05vak5relQzZ1dtQk44anVqT2ZCUEw1alJzZHNWSGpZMGdLOE0tcGpsZDBvblBnY0FheFhRYzlmUVM1bTlnV3prZENuR3pWbElNX0JGUE9BcmdLY2gxOXVhQmZ4UUhoZW44V29fVW9YNW5ZRmVHaVdCa1QtRnNtNjdVVnVUQjlERmNiNUJjX2hQNzQ5cHZNMy1JdURqVVJzME1tUnpCa094TkVULUxKTjlPZWRkRjNxbmM0cDZMVFlZaWRtVzNiRUZ3c1pOeFhmcmdOUzJabVBWLWxvUkVjcUZoUGNxZmFrWlJaVk5lVFNibTdiM3RqNHhycGxyN00?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxNc0NjUk5CbVJMeUxSb05vak5relQzZ1dtQk44anVqT2ZCUEw1alJzZHNWSGpZMGdLOE0tcGpsZDBvblBnY0FheFhRYzlmUVM1bTlnV3prZENuR3pWbElNX0JGUE9BcmdLY2gxOXVhQmZ4UUhoZW44V29fVW9YNW5ZRmVHaVdCa1QtRnNtNjdVVnVUQjlERmNiNUJjX2hQNzQ5cHZNMy1JdURqVV",
@@ -31157,9 +31919,9 @@
       ]
     },
     {
-      "title": "Grève UPS Belgique en plein Black Friday, Cyber Monday et Saint-Nicolas... au-delà des centaines de milliers de colis qui s’accumulent, le combat de 525 travailleurs pour leur emploi - RTBF",
-      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQVVJIMW9rZmw1eHhxc0R3ZEg1TkRDSVA3a3ZqbVRoSVVLSXdqNVBnVHFSYlpDZ0dvUm1zRTRHUnNUejdpYnVlZjRNWE9EazZHNHRueVN3Q3JETnRGNG93M3pJLWlSN2NSZEdKZW5JVEpNbXh0OVhnSVBZOGx0b25EQUpFU0pzQ3NnMTh3V0hwUlYyM1gxSkVtcnNDaEs3NWJranEzclZxOVNVRFBUYnhTQ2NMQ0hwSjZ1VVVJRzlrQVNYWUVmdEJhRERQWnM4S2laTkJuZXZfdUZkYktKMnRyMmpCOUJaMlB0cXN3ODNJVU9NX3ZTMkUyMDlnWFB6NFhlbkNoRnJpaWlnV1J4aDJkYmxvVmIyZ2dYWWpBUWgtMkZranl2bXl6d1lXS01xUQ?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirgJBVV95cUxQVVJIMW9rZmw1eHhxc0R3ZEg1TkRDSVA3a3ZqbVRoSVVLSXdqNVBnVHFSYlpDZ0dvUm1zRTRHUnNUejdpYnVlZjRNWE9EazZHNHRueVN3Q3JETnRGNG93M3pJLWlSN2NSZEdKZW5JVEpNbXh0OVhnSVBZOGx0b25EQUpFU0pzQ3NnMTh3V0hwUlYyM1gxSkVtcnNDaEs3NWJranEzclZxOVNVRF",
+      "title": "Trafic Eurostar perturbé par une grève surprise : un train annulé, d’autres retardés au départ de Bruxelles-Midi - RTBF",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbVdYeUd4UzZxTXlpd3FvT2l1UFBzRVAyTW5wdU55ai1aNjdyRERNeWU1T1c2cXNJM3hqV2xnZ2tHbVhIb0J5OU1oRGl0bV9EZ20yWGtvczBGbVltSlJGUFV1bWRVaE1oVUc1Nl91WnJ6MDdMSFVMTzE2RkFuMUxSOVU2U3U1NFUzZkJIaDBtdUlOM1p6V1cyNUgxRE5kdnhwMUZOemdLNTRQVzJGUTdzRHVwVGhDY2FMUVl2Ym5KdU1SNFVUOFhtNzFBMXhCQ28?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPbVdYeUd4UzZxTXlpd3FvT2l1UFBzRVAyTW5wdU55ai1aNjdyRERNeWU1T1c2cXNJM3hqV2xnZ2tHbVhIb0J5OU1oRGl0bV9EZ20yWGtvczBGbVltSlJGUFV1bWRVaE1oVUc1Nl91WnJ6MDdMSFVMTzE2RkFuMUxSOVU2U3U1NFUzZkJIaDBtdUlOM1p6V1cyNUgxRE5kdnhwMUZOemdLNTRQVz",
       "pubDate": 1795593600000,
       "sourceId": "gn-luttes-be",
       "source": "🇧🇪 Luttes sociales · Belgique",
@@ -31561,1617 +32323,1208 @@
       "themes": [
         "democratie"
       ]
-    },
-    {
-      "title": "Du changement pour les salaires en novembre: découvrez si vous serez payé (légèrement) plus",
-      "link": "https://www.levif.be/economie/mon-argent/du-changement-pour-votre-salaire-en-novembre-decouvrez-si-vous-allez-etre-paye-legerement-plus/",
-      "description": "Les salaires ne seront peut-être pas identiques sur les fiches de paie ce mois-ci. En cause, la réforme du précompte professionnel. Certains y gagnent, mais pas tout le monde. Décryptage. The post Du changement pour les salaires en novembre: découvrez si vous serez payé (légèreme",
-      "pubDate": 1795583160000,
-      "sourceId": "levif",
-      "source": "Le Vif",
-      "pays": "BE",
-      "langue": "fr",
-      "bord": "centre-droite",
-      "themes": [
-        "luttes-sociales",
-        "economie"
-      ]
-    },
-    {
-      "title": "Plans d’épargne-retraite : une économie d’impôt à soupeser",
-      "link": "https://www.lemonde.fr/argent/article/2026/11/25/plans-d-epargne-retraite-une-economie-d-impot-a-soupeser_6815042_1657007.html",
-      "description": "A priori très avantageuse, la mécanique fiscale qui permet de déduire ses cotisations de son revenu imposable est à plusieurs ressorts. Son mode d’emploi mérite une lecture attentive pour un usage optimal.",
-      "pubDate": 1795582813000,
-      "sourceId": "lemonde",
-      "source": "Le Monde",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "centre-gauche",
-      "themes": [
-        "economie",
-        "luttes-sociales"
-      ]
-    },
-    {
-      "title": "À part ça,… Le Milei wallon",
-      "link": "https://matribune.be/a-part-ca-le-milei-wallon/",
-      "description": "David Clarinval a joyeusement précarisé les chômeurs. Pierre-Yves Jeholet va pouvoir précariser plus de 11.000 travailleurs APE. Le grand kif… Dans ses plus beaux rêves,... L’article À part ça,… Le Milei wallon est apparu en premier sur MaTribune.be .",
-      "pubDate": 1795582800000,
-      "sourceId": "matribune",
-      "source": "Ma Tribune",
-      "pays": "BE",
-      "langue": "fr",
-      "bord": "gauche",
-      "themes": [
-        "luttes-sociales"
-      ]
-    },
-    {
-      "title": "Vous partez à la retraite en 2027 ou 2028 ? Comment connaître votre pension malgré le “trou” sur mypension.be - L'Echo",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWg4WDBXczBLdGx5VUVxWGlDM0Y1cjhLVFJDWm8tbU5kdTlWWjF5djNvVkppQUNDNm1lSV9FWnRsMEFYR1N0S3ptZXhXQlE0eGtleTlHaHVmQTRFeUJMOXg0aGJWVUI2eUwyNUZGeDY4NU5lVmlPM2dMU0xnVmJzNVFQYnhuQlp0c29hd2hNWHpzNklIaWQxMmloZDcyOGE5UmZPeUVRaDlyT2tPT1ZrUDhkLTg2czNNQXY4aHJTT0VCUGs?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWg4WDBXczBLdGx5VUVxWGlDM0Y1cjhLVFJDWm8tbU5kdTlWWjF5djNvVkppQUNDNm1lSV9FWnRsMEFYR1N0S3ptZXhXQlE0eGtleTlHaHVmQTRFeUJMOXg0aGJWVUI2eUwyNUZGeDY4NU5lVmlPM2dMU0xnVmJzNVFQYnhuQlp0c29hd2hNWHpzNklIaWQxMmloZDcyOGE5UmZPeUVRaDlyT2",
-      "pubDate": 1795582800000,
-      "sourceId": "lecho",
-      "source": "L'Écho",
-      "pays": "BE",
-      "langue": "fr",
-      "bord": "droite",
-      "themes": [
-        "luttes-sociales"
-      ]
-    },
-    {
-      "title": "Pour un dialogue humains-machines",
-      "link": "https://www.ledevoir.com/opinion/idees/1027469/dialogue-humains-machines",
-      "description": "Apprendre à chacun comment fonctionne l’influence est devenu une affaire de démocratie.",
-      "pubDate": 1795582800000,
-      "sourceId": "ledevoir",
-      "source": "Le Devoir",
-      "pays": "INT",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "democratie"
-      ]
-    },
-    {
-      "title": "On vous explique pourquoi les créateurs de contenus contestent les règles de pluralisme que l'Arcom veut leur imposer pour la présidentielle de 2027",
-      "link": "https://www.franceinfo.fr/elections/on-vous-explique-pourquoi-les-createurs-de-contenus-contestent-les-regles-de-pluralisme-que-l-arcom-veut-leur-imposer-pour-la-presidentielle-de-2027_8297736.html#xtor=RSS-3-[lestitres]",
-      "description": "Le gendarme de l'audiovisuel souhaite que les principaux créateurs de contenus en ligne, comme HugoDécrypte ou Guillaume Pley, respectent des règles de temps de parole et de déontologie durant la campagne présidentielle.",
-      "pubDate": 1795582575000,
-      "sourceId": "francetvinfo",
-      "source": "France Info",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "centre-gauche",
-      "themes": [
-        "democratie"
-      ]
-    },
-    {
-      "title": "Logement, justice, soins… Le départ d'une victime de violences conjugales de son foyer lui coûte presque une année de salaire",
-      "link": "https://www.franceinfo.fr/societe/violences-faites-aux-femmes/logement-justice-soins-le-depart-d-une-victime-de-violences-conjugales-de-son-foyer-represente-presque-une-annee-de-salaire_8297718.html#xtor=RSS-3-[lestitres]",
-      "description": "A l'occasion de la journée de lutte contre les violences faites aux femmes, la Fondation des femmes a publié un rapport pour chiffrer le coût d'un départ du foyer d'une femme victime de violences conjugales.",
-      "pubDate": 1795582462000,
-      "sourceId": "francetvinfo",
-      "source": "France Info",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "centre-gauche",
-      "themes": [
-        "justice",
-        "luttes-sociales"
-      ]
-    },
-    {
-      "title": "Présidentielle 2027 : au RN, la certitude de la victoire enivre les élus et inquiète Marine Le Pen",
-      "link": "https://www.lemonde.fr/politique/article/2026/11/25/presidentielle-2027-au-rn-la-certitude-de-la-victoire-enivre-les-elus-et-inquiete-marine-le-pen_6815034_823448.html",
-      "description": "Les adversaires du Rassemblement national soulignent l’arrogance des députés d’extrême droite dans les médias, les réseaux sociaux et à l’Assemblée nationale. De récents faux pas de communication attestent d’un état d’esprit euphorique.",
-      "pubDate": 1795580103000,
-      "sourceId": "lemonde",
-      "source": "Le Monde",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "centre-gauche",
-      "themes": [
-        "democratie",
-        "tech-numerique"
-      ]
-    },
-    {
-      "title": "Le Monde révèle un réseau de détournement de puces Nvidia en Asie - Investing.com France",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa2V6ZG1JM04tNU1DdjBhQkRacURrajhXdUxWY19ZbG9wS29vUDdSODBkQ3htbVJnc1kzcE9jVmpxNTFKbFljN0N6OHFiQ1UzandJcVVyZ3BraEtuTDRLVXlUZHRRblg2UFpPZzJEcjBCNlhPNk5qeDJDcnNmWkR4NE14MUhWdFRWU3AwVGtkV1gzX3hQLWs2ckVLYzVDQzVnWDNMeHlEbHd1dTBoTndUbFY0Um1LeG1BMnA1aWJR?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOa2V6ZG1JM04tNU1DdjBhQkRacURrajhXdUxWY19ZbG9wS29vUDdSODBkQ3htbVJnc1kzcE9jVmpxNTFKbFljN0N6OHFiQ1UzandJcVVyZ3BraEtuTDRLVXlUZHRRblg2UFpPZzJEcjBCNlhPNk5qeDJDcnNmWkR4NE14MUhWdFRWU3AwVGtkV1gzX3hQLWs2ckVLYzVDQzVnWDNMeHlEbHd1dT",
-      "pubDate": 1795578720000,
-      "sourceId": "gn-corruption-int",
-      "source": "🌍 Corruption · International",
-      "pays": "INT",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "corruption",
-        "international"
-      ]
-    },
-    {
-      "title": "La loi intégrale contre les violences sexistes et sexuelles aura-t-elle les moyens de ses ambitions ?",
-      "link": "https://www.alternatives-economiques.fr/la-loi-integrale-contre-les-violences-sexistes-et-sexuelles-aura-t-elle-les-moyens-de-ses-ambitions",
-      "description": "La journée internationale de luttes contre les violences faites aux femmes, ce 25 novembre 2026, est particulière&amp;nbsp;: la proposition dite de « loi intégrale » contre les violences sexistes et sexuelles (VSS), a été adoptée en première lecture par l&amp;#8217;Assemblée nati",
-      "pubDate": 1795578343000,
-      "sourceId": "alt-eco",
-      "source": "Alternatives Économiques",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "gauche",
-      "themes": [
-        "democratie"
-      ]
-    },
-    {
-      "title": "Victorian Labor in danger of losing opposition status at election, with former premiers’ seats likely to be lost",
-      "link": "https://theconversation.com/victorian-labor-in-danger-of-losing-opposition-status-at-election-with-former-premiers-seats-likely-to-be-lost-297280",
-      "description": "Just days out from polling day, the polls indicate a best case scenario for Labor still has them trailing the Coalition after preferences by ten points.",
-      "pubDate": 1795576743000,
-      "sourceId": "theconversation",
-      "source": "The Conversation",
-      "pays": "INT",
-      "langue": "en",
-      "bord": "neutre",
-      "themes": [
-        "democratie"
-      ]
-    },
-    {
-      "title": "RDC: le gouvernement s'explique auprès du Vatican après les incidents visant l'Église catholique",
-      "link": "https://www.rfi.fr/fr/afrique/20261125-rdc-le-gouvernement-s-explique-aupr%C3%A8s-du-vatican-apr%C3%A8s-les-incidents-visant-l-%C3%A9glise-catholique",
-      "description": "En République démocratique du Congo (RDC), le gouvernement clarifie auprès du Vatican les incidents survenus dimanche à Kinshasa et lundi à Lubumbashi, qui ont ravivé les tensions entre le pouvoir et l'Église catholique. Le vice-Premier ministre chargé de l'Intérieur et de la Séc",
-      "pubDate": 1795576226000,
-      "sourceId": "rfi-afrique",
-      "source": "RFI Afrique",
-      "pays": "INT",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "democratie"
-      ]
-    },
-    {
-      "title": "Etats-Unis : Après l’affaire Nvidia, les élus républicains prennent leurs distances avec Trump",
-      "link": "https://www.20minutes.fr/monde/etats-unis/4265538-20261125-etats-unis-apres-affaire-nvidia-elus-republicains-prennent-distances-trump?at_medium=display&amp;at_campaign=149",
-      "description": "Après le retour de Jensen Huang à la tête de Nvidia, des élus républicains ont réclamé ce mardi des enquêtes sur le rôle de Donald Trump et sur un possible détournement de puces vers la Chine",
-      "pubDate": 1795570706000,
-      "sourceId": "20minutes",
-      "source": "20 Minutes",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "centre",
-      "themes": [
-        "corruption",
-        "international"
-      ]
-    },
-    {
-      "title": "Real video of NYC lawmaker Jordan Wright's eye roll fuels lizard conspiracy theory",
-      "link": "https://www.snopes.com/fact-check/nyc-assemblyman-eye-roll-lizard/",
-      "description": "“Obviously I’m a human being,” Wright reportedly told the New York Post.",
-      "pubDate": 1795566660000,
-      "sourceId": "snopes",
-      "source": "Snopes",
-      "pays": "INT",
-      "langue": "en",
-      "bord": "neutre",
-      "themes": [
-        "auto-defense"
-      ]
-    },
-    {
-      "title": "Grands projets : une meilleure protection de l’eau chez les Premières Nations réclamée",
-      "link": "https://ici.radio-canada.ca/article/autochtones/2302783/grands-projets-protection-eau-potable-premieres-nations",
-      "description": "L'Assemblée des Premières Nations croit que le projet de loi C-37 ne suffit pas pour protéger l'eau potable.",
-      "pubDate": 1795564404000,
-      "sourceId": "radio-canada",
-      "source": "Radio-Canada",
-      "pays": "INT",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "climat-environnement",
-        "democratie"
-      ]
-    },
-    {
-      "title": "Geneviève Biron quittera Santé Québec en mai 2027",
-      "link": "https://ici.radio-canada.ca/article/info/2302870/genevieve-biron-quitte-sante-quebec",
-      "description": "Le gouvernement du Parti québécois maintient vouloir abolir la société d'État.",
-      "pubDate": 1795563212000,
-      "sourceId": "radio-canada",
-      "source": "Radio-Canada",
-      "pays": "INT",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "democratie",
-        "sante"
-      ]
-    },
-    {
-      "title": "«Congo Boy»: à Bangui, quatre frères et sœurs à nourrir, et un rêve de rappeur",
-      "link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261124-congo-boy-%C3%A0-bangui-quatre-fr%C3%A8res-et-s%C5%93urs-%C3%A0-nourrir-et-un-r%C3%AAve-de-rappeur",
-      "description": "Il est né en 1997 en République démocratique du Congo, il a grandi comme réfugié à Bangui, en Centrafrique, et il chantait avant de filmer. En mai 2026, Rafiki Fariala a présenté à Cannes, en sélection Un Certain Regard, Congo Boy, son premier film, et le premier long métrage de ",
-      "pubDate": 1795562065000,
-      "sourceId": "rfi-afrique",
-      "source": "RFI Afrique",
-      "pays": "INT",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "democratie",
-        "culture"
-      ]
-    },
-    {
-      "title": "Le groupe chinois Huawei reconnu coupable de vol de secrets industriels aux États-Unis",
-      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261124-le-groupe-chinois-huawei-reconnu-coupable-de-vol-de-secret-industriel-aux-%C3%A9tats-unis",
-      "description": "Mardi, à New-York, un jury fédéral a reconnu coupable le groupe chinois Huawei de fraude bancaire et de vol de secrets industriels. Le groupe était notamment accusé d'avoir tenté de recruter des salariés d'entreprises américaines de télécommunications, obtenant d'eux, au passage,",
-      "pubDate": 1795561284000,
-      "sourceId": "france24",
-      "source": "France 24",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "corruption",
-        "tech-numerique"
-      ]
-    },
-    {
-      "title": "Natuurlijk is er een alternatief: verkiezingen",
-      "link": "https://www.standaard.be/opinies/natuurlijk-is-er-een-alternatief-verkiezingen/165039624.html",
-      "description": "Hoezo, we kunnen ons geen verkiezingen veroorloven, vraagt Gommaar Van Reybrouck Van Gelder. Dit is toch een democratie?",
-      "pubDate": 1795561140000,
-      "sourceId": "de-standaard",
-      "source": "De Standaard",
-      "pays": "BE",
-      "langue": "nl",
-      "bord": "centre-droite",
-      "themes": [
-        "democratie"
-      ]
-    },
-    {
-      "title": "Serment au roi : tous les partis veulent siéger, Québec fait appel",
-      "link": "https://ici.radio-canada.ca/article/info/2302735/serment-roi-plq-presidente-assemblee-nationale-pq",
-      "description": "Les députés pourront-ils ou non siéger à l’Assemblée nationale le 1er décembre?",
-      "pubDate": 1795559118000,
-      "sourceId": "radio-canada",
-      "source": "Radio-Canada",
-      "pays": "INT",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "democratie"
-      ]
-    },
-    {
-      "title": "Tremplin de l’emploi : quelles réponses à la réforme du chômage ? - Vedia",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLWRPQVZaMF9zN2lpOE5rSnNmNFExTnAtQnZ3OHQ4cGlXS2RPaWxsejRUdHRTX2R6eEc2WGtGMTdXWUdRWmF1THlEdmsxVWstYzVkTUN1M0U2TGNYTXVtOG1pdWwyX1RGOV82WVhlVzRlck9QYlJtQzljMmtCVGtmZ0s2UklWZkgxLTVUUWZoemhrM0wyRlE?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOLWRPQVZaMF9zN2lpOE5rSnNmNFExTnAtQnZ3OHQ4cGlXS2RPaWxsejRUdHRTX2R6eEc2WGtGMTdXWUdRWmF1THlEdmsxVWstYzVkTUN1M0U2TGNYTXVtOG1pdWwyX1RGOV82WVhlVzRlck9QYlJtQzljMmtCVGtmZ0s2UklWZkgxLTVUUWZoemhrM0wyRlE?oc=5\" target=\"_blank\">Trem",
-      "pubDate": 1795558594000,
-      "sourceId": "vedia",
-      "source": "Vedia (Verviers)",
-      "pays": "BE",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "luttes-sociales",
-        "economie"
-      ]
-    },
-    {
-      "title": "Manifestation du 17 octobre : une enquête ouverte à Paris pour « tentative de meurtre » sur un adolescent blessé",
-      "link": "https://www.ouest-france.fr/societe/manifestation/manifestation-du-17-octobre-une-enquete-ouverte-a-paris-pour-tentative-de-meurtre-sur-un-adolescent-blesse-94493bde-e84f-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&amp;utm_medium=fluxrss&amp;utm_campaign=banquedecontenu",
-      "description": "Un adolescent qui manifestait le 17 octobre lors du premier samedi de mobilisation sociale contre la vie chère avait été blessé au thorax, selon « Mediapart ». Une enquête est en cours, elle a été ouverte pour « tentative de meurtre sur un adolescent de 15 ans », a indiqué ce mar",
-      "pubDate": 1795557078000,
-      "sourceId": "ouest-france",
-      "source": "Ouest-France",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "centre",
-      "themes": [
-        "luttes-sociales"
-      ]
-    },
-    {
-      "title": "Energy and climate have been overlooked at Victoria’s election – but there’s a lot at stake",
-      "link": "https://theconversation.com/energy-and-climate-have-been-overlooked-at-victorias-election-but-theres-a-lot-at-stake-295871",
-      "description": "The Victorian election could trigger a sharp backward step on climate and energy policies.",
-      "pubDate": 1795556250000,
-      "sourceId": "theconversation",
-      "source": "The Conversation",
-      "pays": "INT",
-      "langue": "en",
-      "bord": "neutre",
-      "themes": [
-        "democratie"
-      ]
-    },
-    {
-      "title": "La justice européenne autorise le refoulement de migrants si leurs déplacements ont été «instrumentalisés»",
-      "link": "https://www.rfi.fr/fr/europe/20261124-la-justice-europ%C3%A9enne-autorise-le-refoulement-de-migrants-si-leurs-d%C3%A9placements-ont-%C3%A9t%C3%A9-instrumentalis%C3%A9s",
-      "description": "La Cour européenne des droits humains (CEDH) a jugé, mardi 24 novembre 2026, que les États peuvent refouler des migrants à leurs frontières lorsqu'ils arrivent d'un État « instrumentalisant » la migration et qu'ils ne sont pas particulièrement vulnérables. La décision a été prise",
-      "pubDate": 1795555250000,
-      "sourceId": "rfi",
-      "source": "RFI",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "justice",
-        "democratie"
-      ]
-    },
-    {
-      "title": "EN DIRECT - Présidentielle 2027 : Édouard Philippe dénonce une «vendetta judiciaire» après l’ouverture d’une enquête au Havre",
-      "link": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-en-quete-de-parrainage-de-nombreux-candidats-attendus-au-congres-des-maires-de-france-20261124",
-      "description": "Une enquête a été ouverte à la suite d’un signalement à la justice pour détournement de fonds publics à la communauté urbaine du Havre dirigée par Édouard Philippe.",
-      "pubDate": 1795554782000,
-      "sourceId": "lefigaro",
-      "source": "Le Figaro",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "droite",
-      "themes": [
-        "corruption",
-        "justice"
-      ]
-    },
-    {
-      "title": "Manifestation du 17 octobre : enquête ouverte pour tentative de meurtre sur un adolescent à Paris - Libération",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxObmVpYUs4b21DYTBMWDVPMUx5U0g0RnFOLXJnTllBNV9kSmY3WEZtSzItVFJzbHp2eWJrQkJNeUJ6TGJZekg4eHNMSWcxU1g2dUpZdVdVcjhNM0JwbXdySlVBcGJYNE13UE5NQjZGOEtOZkUzdzZDUWxxX2VBMS11ZDB4ckc1YlhhREVXdW1RQ0RmOGgyT3duSlVhU3F4Tm9qR0hxWU5PMkN4S3VfemFEVzAxZllqbFFoOFhURHhMY2VEeU03OC01Tk5kSmc3dUp0Tlk5OXAxcFc4YkdneS1jMXRISXV6VkxKVzByUDRQNXJqX2ZrODR0NjNWSHNmNkl1MjJSNU9POVcybWdRWEE?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxObmVpYUs4b21DYTBMWDVPMUx5U0g0RnFOLXJnTllBNV9kSmY3WEZtSzItVFJzbHp2eWJrQkJNeUJ6TGJZekg4eHNMSWcxU1g2dUpZdVdVcjhNM0JwbXdySlVBcGJYNE13UE5NQjZGOEtOZkUzdzZDUWxxX2VBMS11ZDB4ckc1YlhhREVXdW1RQ0RmOGgyT3duSlVhU3F4Tm9qR0hxWU5PMkN4S3",
-      "pubDate": 1795554600000,
-      "sourceId": "checknews",
-      "source": "CheckNews (Libération)",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "luttes-sociales"
-      ]
-    },
-    {
-      "title": "Une enquête ouverte pour tentative de meurtre sur un adolescent à Paris lors de la manifestation du 17 octobre - franceinfo",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMlZDWjRWdkRUMGNPZGlLQlRmc3Q4UDJVOFFTU1FvU0hHcUtsbk1FNzVfaEJ1U3lTdWtmZjFnNmMxZUc3MWpXSnY2TU5zNWhoZTBCaHYyRnB4YzczcnhjTkIydjU4TmZtVzNzcDdlanltMUV5emNHMzJBRkVMSnpVMnhZWHFQajkwSWxVNU1uT1RIRExRcW1lZHN5Q3VwOGZmV0FLQ3RSTHI2d3RpTFlBT0t3cWZMbzRGejl5S1U5T1l0R2Zsd1FOSkE4TmluYnJQSnFfNnFnV09mZXJGNWZPRDJDWVBUa0RvYlhoMEpQYmNVeG1nalpLVVRIbkxRYzMzSzVhd0V5bDd1cTYtTzRhX0JR?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgJBVV95cUxNMlZDWjRWdkRUMGNPZGlLQlRmc3Q4UDJVOFFTU1FvU0hHcUtsbk1FNzVfaEJ1U3lTdWtmZjFnNmMxZUc3MWpXSnY2TU5zNWhoZTBCaHYyRnB4YzczcnhjTkIydjU4TmZtVzNzcDdlanltMUV5emNHMzJBRkVMSnpVMnhZWHFQajkwSWxVNU1uT1RIRExRcW1lZHN5Q3VwOGZmV0FLQ3RSTHI2d3",
-      "pubDate": 1795551867000,
-      "sourceId": "gn-luttes-fr",
-      "source": "🇫🇷 Luttes sociales · France",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "neutre",
-      "themes": [
-        "luttes-sociales"
-      ]
-    },
-    {
-      "title": "L’Assemblée nationale adopte le projet de loi sur le logement, avec les voix du Rassemblement national",
-      "link": "https://www.lemonde.fr/societe/article/2026/11/24/l-assemblee-nationale-adopte-le-projet-de-loi-sur-le-logement-avec-les-voix-du-rassemblement-national_6814849_3224.html",
-      "description": "Le ministre du logement, Vincent Jeanbrun, mise sur la suppression, lors de la commission mixte paritaire de décembre, de l’amendement du RN qui met fin à l’interdiction de louer les passoires thermiques.",
-      "pubDate": 1795551765000,
-      "sourceId": "lemonde",
-      "source": "Le Monde",
-      "pays": "FR",
-      "langue": "fr",
-      "bord": "centre-gauche",
-      "themes": [
-        "luttes-sociales",
-        "democratie"
-      ]
     }
   ],
   "feedStatus": {
     "le-soir": {
       "status": "ok",
       "items": 1,
-      "ms": 680,
+      "ms": 897,
       "nom": "Le Soir"
     },
     "rtbf-info": {
       "status": "ok",
       "items": 6,
-      "ms": 2260,
+      "ms": 1012,
       "nom": "RTBF Info"
     },
     "rtbf-belgique": {
       "status": "ok",
-      "items": 2,
-      "ms": 6321,
+      "items": 3,
+      "ms": 8558,
       "nom": "RTBF Belgique"
     },
     "rtbf-monde": {
       "status": "ok",
-      "items": 4,
-      "ms": 7033,
+      "items": 3,
+      "ms": 8611,
       "nom": "RTBF Monde"
     },
     "rtbf-investig": {
       "status": "ok",
       "items": 0,
-      "ms": 2328,
+      "ms": 1779,
       "nom": "RTBF Investigation"
     },
     "rtbf-factcheck": {
       "status": "ok",
       "items": 7,
-      "ms": 1417,
+      "ms": 2158,
       "nom": "RTBF Fact-checking"
     },
     "rtbf-eco": {
       "status": "ok",
       "items": 1,
-      "ms": 1485,
+      "ms": 955,
       "nom": "RTBF Économie"
     },
     "levif": {
       "status": "ok",
-      "items": 5,
-      "ms": 2746,
+      "items": 4,
+      "ms": 4546,
       "nom": "Le Vif"
     },
     "medor": {
       "status": "ok",
       "items": 4,
-      "ms": 1323,
+      "ms": 1933,
       "nom": "Médor"
     },
     "alterechos": {
       "status": "ok",
       "items": 3,
-      "ms": 5941,
+      "ms": 8249,
       "nom": "Alter Échos"
     },
     "axelle": {
       "status": "ok",
-      "items": 1,
-      "ms": 1032,
+      "items": 2,
+      "ms": 1099,
       "nom": "Axelle Magazine"
     },
     "imagine": {
       "status": "ok",
       "items": 0,
-      "ms": 942,
+      "ms": 994,
       "nom": "Imagine Demain le monde"
     },
     "tchak": {
       "status": "ok",
       "items": 3,
-      "ms": 2384,
+      "ms": 3157,
       "nom": "Tchak"
     },
     "wilfried": {
       "status": "ok",
       "items": 0,
-      "ms": 2392,
+      "ms": 2739,
       "nom": "Wilfried"
     },
     "stuut": {
       "status": "ok",
-      "items": 1,
-      "ms": 1297,
+      "items": 0,
+      "ms": 1540,
       "nom": "Le Stuut"
     },
     "chronik": {
       "status": "ok",
       "items": 0,
-      "ms": 1049,
+      "ms": 1315,
       "nom": "Chronik.be"
     },
     "agirparculture": {
       "status": "ok",
       "items": 0,
-      "ms": 1221,
+      "ms": 1523,
       "nom": "Agir par la Culture"
     },
     "rcf": {
       "status": "ok",
       "items": 0,
-      "ms": 7332,
+      "ms": 10472,
       "nom": "RCF"
     },
     "matribune": {
       "status": "ok",
       "items": 2,
-      "ms": 2341,
+      "ms": 3364,
       "nom": "Ma Tribune"
     },
     "pourpress": {
       "status": "ok",
       "items": 5,
-      "ms": 4539,
+      "ms": 4994,
       "nom": "Pour.press"
     },
     "solidaire": {
       "status": "ok",
       "items": 0,
-      "ms": 1520,
+      "ms": 2064,
       "nom": "Solidaire (PTB)"
     },
     "pan-be": {
       "status": "ok",
       "items": 0,
-      "ms": 5276,
+      "ms": 2114,
       "nom": "PAN.be (satirique)"
     },
     "kairos": {
       "status": "ok",
       "items": 1,
-      "ms": 2791,
+      "ms": 2687,
       "nom": "Kairos Presse"
     },
     "bruxelles-devie": {
       "status": "ok",
       "items": 2,
-      "ms": 1491,
+      "ms": 2161,
       "nom": "Bruxelles Dévie"
     },
     "gauche-anticapitaliste": {
       "status": "ok",
       "items": 2,
-      "ms": 1577,
+      "ms": 2244,
       "nom": "Gauche Anticapitaliste"
     },
     "radio-air-libre": {
       "status": "ok",
       "items": 0,
-      "ms": 1392,
+      "ms": 2064,
       "nom": "Radio Air Libre"
     },
     "xr-belgique": {
       "status": "ok",
       "items": 0,
-      "ms": 1415,
+      "ms": 2078,
       "nom": "Extinction Rebellion BE"
     },
     "telesambre": {
       "status": "ok",
       "items": 0,
-      "ms": 1567,
+      "ms": 2211,
       "nom": "Télésambre (Charleroi)"
     },
     "antennecentre": {
       "status": "ok",
       "items": 0,
-      "ms": 1559,
+      "ms": 2204,
       "nom": "Antenne Centre (La Louvière)"
     },
     "notele": {
       "status": "ok",
       "items": 1,
-      "ms": 1610,
+      "ms": 2268,
       "nom": "Notélé (Tournai)"
     },
     "bx1": {
       "status": "ok",
       "items": 1,
-      "ms": 1724,
+      "ms": 2501,
       "nom": "BX1 (Bruxelles)"
     },
     "rtc-liege": {
       "status": "ok",
       "items": 1,
-      "ms": 1412,
+      "ms": 2055,
       "nom": "RTC Télé Liège"
     },
     "matele": {
       "status": "ok",
       "items": 0,
-      "ms": 1601,
+      "ms": 2216,
       "nom": "Matele (Namur)"
     },
     "tvlux": {
       "status": "ok",
       "items": 1,
-      "ms": 1661,
+      "ms": 2331,
       "nom": "TV Lux (Luxembourg)"
     },
     "tvcom": {
       "status": "ok",
       "items": 1,
-      "ms": 1546,
+      "ms": 2229,
       "nom": "TVCom (Brabant wallon)"
     },
     "vedia": {
       "status": "ok",
       "items": 0,
-      "ms": 1583,
+      "ms": 2281,
       "nom": "Vedia (Verviers)"
     },
     "dh-liege": {
       "status": "ok",
       "items": 0,
-      "ms": 1637,
+      "ms": 2416,
       "nom": "DH Liège"
     },
     "sudinfo-hainaut": {
       "status": "ok",
-      "items": 1,
-      "ms": 1749,
+      "items": 2,
+      "ms": 2553,
       "nom": "Sudinfo Hainaut"
     },
     "lalibre": {
       "status": "ok",
       "items": 3,
-      "ms": 1706,
+      "ms": 2307,
       "nom": "La Libre Belgique"
     },
     "lecho": {
       "status": "ok",
-      "items": 1,
-      "ms": 1758,
+      "items": 0,
+      "ms": 2396,
       "nom": "L'Écho"
     },
     "lavenir": {
       "status": "ok",
       "items": 1,
-      "ms": 1683,
+      "ms": 2320,
       "nom": "L'Avenir"
     },
     "dhnet": {
       "status": "ok",
       "items": 0,
-      "ms": 1671,
+      "ms": 2247,
       "nom": "DH Les Sports+"
     },
     "de-standaard": {
       "status": "ok",
-      "items": 0,
-      "ms": 5481,
+      "items": 1,
+      "ms": 7910,
       "nom": "De Standaard"
     },
     "de-morgen": {
       "status": "ok",
       "items": 0,
-      "ms": 2010,
+      "ms": 2670,
       "nom": "De Morgen"
     },
     "knack": {
       "status": "ok",
       "items": 0,
-      "ms": 3848,
+      "ms": 5945,
       "nom": "Knack"
     },
     "vrt-nws": {
       "status": "ok",
-      "items": 1,
-      "ms": 2292,
+      "items": 0,
+      "ms": 2639,
       "nom": "VRT NWS"
     },
     "bruzz": {
       "status": "ok",
       "items": 0,
-      "ms": 1641,
+      "ms": 2629,
       "nom": "BRUZZ"
     },
     "apache": {
-      "status": "error",
+      "status": "ok",
       "items": 0,
-      "ms": 1789,
-      "error": "HTTP 429",
+      "ms": 3282,
       "nom": "Apache"
     },
     "rektoverso": {
       "status": "ok",
       "items": 0,
-      "ms": 1975,
+      "ms": 3192,
       "nom": "Rekto:Verso"
     },
     "hln": {
       "status": "ok",
       "items": 0,
-      "ms": 2076,
+      "ms": 3062,
       "nom": "Het Laatste Nieuws"
     },
     "nieuwsblad": {
       "status": "ok",
-      "items": 1,
-      "ms": 5706,
+      "items": 0,
+      "ms": 7925,
       "nom": "Het Nieuwsblad"
     },
     "detijd": {
       "status": "ok",
       "items": 0,
-      "ms": 2088,
+      "ms": 3126,
       "nom": "De Tijd"
     },
     "basta": {
       "status": "ok",
       "items": 4,
-      "ms": 1966,
+      "ms": 3243,
       "nom": "Basta!"
     },
     "acrimed": {
       "status": "ok",
       "items": 5,
-      "ms": 2482,
+      "ms": 3463,
       "nom": "Acrimed"
     },
     "arretsurimages": {
       "status": "ok",
-      "items": 2,
-      "ms": 2182,
+      "items": 1,
+      "ms": 3045,
       "nom": "Arrêt sur images"
     },
     "aoc": {
       "status": "ok",
       "items": 2,
-      "ms": 2711,
+      "ms": 3802,
       "nom": "AOC"
     },
     "ballast": {
       "status": "ok",
       "items": 2,
-      "ms": 3089,
+      "ms": 4133,
       "nom": "Ballast"
     },
     "blast": {
       "status": "ok",
       "items": 6,
-      "ms": 2456,
+      "ms": 3793,
       "nom": "Blast"
     },
     "mediapart": {
       "status": "ok",
       "items": 4,
-      "ms": 2509,
+      "ms": 3519,
       "nom": "Mediapart"
     },
     "reflets": {
       "status": "ok",
       "items": 2,
-      "ms": 6437,
+      "ms": 8760,
       "nom": "Reflets.info"
     },
     "monde-diplo": {
       "status": "ok",
       "items": 2,
-      "ms": 6029,
+      "ms": 8567,
       "nom": "Le Monde diplomatique"
     },
     "reporterre": {
       "status": "ok",
       "items": 4,
-      "ms": 3263,
+      "ms": 4300,
       "nom": "Reporterre"
     },
     "disclose": {
       "status": "ok",
       "items": 4,
-      "ms": 3769,
+      "ms": 4926,
       "nom": "Disclose"
     },
     "lesjours": {
       "status": "ok",
       "items": 2,
-      "ms": 3181,
+      "ms": 4402,
       "nom": "Les Jours"
     },
     "fakir": {
       "status": "ok",
       "items": 3,
-      "ms": 3202,
+      "ms": 4335,
       "nom": "Fakir"
     },
     "lemedia": {
       "status": "ok",
       "items": 0,
-      "ms": 3325,
+      "ms": 4413,
       "nom": "Le Média"
     },
     "auposte": {
       "status": "ok",
       "items": 1,
-      "ms": 7387,
+      "ms": 10126,
       "nom": "Au Poste"
     },
     "contretemps": {
       "status": "ok",
-      "items": 2,
-      "ms": 4258,
+      "items": 3,
+      "ms": 5296,
       "nom": "Contretemps"
     },
     "cqfd": {
       "status": "ok",
       "items": 1,
-      "ms": 4283,
+      "ms": 5583,
       "nom": "CQFD"
     },
     "bondyblog": {
       "status": "ok",
       "items": 2,
-      "ms": 3728,
+      "ms": 4937,
       "nom": "Bondy Blog"
     },
     "labreche": {
       "status": "ok",
       "items": 2,
-      "ms": 4980,
+      "ms": 6786,
       "nom": "La Brèche"
     },
     "lecri": {
       "status": "ok",
       "items": 0,
-      "ms": 4286,
+      "ms": 5386,
       "nom": "Le Cri"
     },
     "fracas": {
       "status": "ok",
       "items": 4,
-      "ms": 6126,
+      "ms": 8475,
       "nom": "Fracas"
     },
     "climax": {
-      "status": "error",
+      "status": "ok",
       "items": 0,
-      "ms": 4058,
-      "error": "HTTP 429",
+      "ms": 5115,
       "nom": "Climax"
     },
     "deferlante": {
       "status": "ok",
       "items": 0,
-      "ms": 3890,
+      "ms": 5066,
       "nom": "La Déferlante"
     },
     "politis": {
       "status": "ok",
       "items": 1,
-      "ms": 4013,
+      "ms": 5258,
       "nom": "Politis"
     },
     "regards": {
       "status": "ok",
       "items": 3,
-      "ms": 4399,
+      "ms": 5710,
       "nom": "Regards"
     },
     "frustration": {
       "status": "ok",
       "items": 3,
-      "ms": 6028,
+      "ms": 8732,
       "nom": "Frustration Magazine"
     },
     "lvsl": {
       "status": "ok",
       "items": 0,
-      "ms": 7096,
+      "ms": 9721,
       "nom": "Le Vent Se Lève"
     },
     "streetpress": {
-      "status": "error",
+      "status": "ok",
       "items": 0,
-      "ms": 4030,
-      "error": "HTTP 429",
+      "ms": 5905,
       "nom": "StreetPress"
     },
     "lutteouvriere": {
       "status": "ok",
       "items": 0,
-      "ms": 4311,
+      "ms": 5602,
       "nom": "Lutte Ouvrière"
     },
     "revpermanente": {
       "status": "ok",
       "items": 3,
-      "ms": 4321,
+      "ms": 5659,
       "nom": "Révolution Permanente"
     },
     "surligneurs": {
       "status": "ok",
       "items": 2,
-      "ms": 8166,
+      "ms": 9111,
       "nom": "Les Surligneurs"
     },
     "alt-eco": {
       "status": "ok",
       "items": 4,
-      "ms": 4294,
+      "ms": 5891,
       "nom": "Alternatives Économiques"
     },
     "grandcontinent": {
       "status": "ok",
       "items": 0,
-      "ms": 4147,
+      "ms": 5586,
       "nom": "Le Grand Continent"
     },
     "lemonde": {
       "status": "ok",
-      "items": 5,
-      "ms": 3903,
+      "items": 4,
+      "ms": 5594,
       "nom": "Le Monde"
     },
     "francetvinfo": {
       "status": "ok",
-      "items": 3,
-      "ms": 6075,
+      "items": 2,
+      "ms": 8351,
       "nom": "France Info"
     },
     "liberation": {
       "status": "ok",
       "items": 5,
-      "ms": 4282,
+      "ms": 6406,
       "nom": "Libération"
     },
     "humanite": {
       "status": "ok",
       "items": 7,
-      "ms": 6690,
+      "ms": 9407,
       "nom": "L'Humanité"
     },
     "france24": {
       "status": "ok",
-      "items": 9,
-      "ms": 4253,
+      "items": 8,
+      "ms": 5893,
       "nom": "France 24"
     },
     "rfi": {
       "status": "ok",
-      "items": 7,
-      "ms": 4262,
+      "items": 8,
+      "ms": 6061,
       "nom": "RFI"
     },
     "nextink": {
       "status": "ok",
       "items": 4,
-      "ms": 6203,
+      "ms": 7876,
       "nom": "Next"
     },
     "korii": {
       "status": "ok",
       "items": 0,
-      "ms": 4511,
+      "ms": 6238,
       "nom": "Korii"
     },
     "marsactu": {
       "status": "ok",
       "items": 1,
-      "ms": 6046,
+      "ms": 7886,
       "nom": "Marsactu"
     },
     "usbek-rica": {
       "status": "ok",
       "items": 3,
-      "ms": 4434,
+      "ms": 6372,
       "nom": "Usbek & Rica"
     },
     "bon-pote": {
       "status": "ok",
       "items": 2,
-      "ms": 5422,
+      "ms": 10428,
       "nom": "Bon Pote"
     },
     "natura-sciences": {
       "status": "ok",
       "items": 1,
-      "ms": 6325,
+      "ms": 8830,
       "nom": "Natura Sciences"
     },
     "orient-xxi": {
       "status": "ok",
       "items": 1,
-      "ms": 5192,
+      "ms": 6831,
       "nom": "Orient XXI"
     },
     "lagedefaire": {
       "status": "ok",
       "items": 0,
-      "ms": 5115,
+      "ms": 6814,
       "nom": "L'Âge de Faire"
     },
     "lefigaro": {
       "status": "ok",
-      "items": 6,
-      "ms": 4655,
+      "items": 7,
+      "ms": 6736,
       "nom": "Le Figaro"
     },
     "lesechos": {
       "status": "ok",
-      "items": 1,
-      "ms": 5515,
+      "items": 0,
+      "ms": 6979,
       "nom": "Les Échos"
     },
     "ouest-france": {
       "status": "ok",
       "items": 2,
-      "ms": 6215,
+      "ms": 8750,
       "nom": "Ouest-France"
     },
     "20minutes": {
       "status": "ok",
-      "items": 2,
-      "ms": 4737,
+      "items": 5,
+      "ms": 6658,
       "nom": "20 Minutes"
     },
     "lopinion": {
       "status": "ok",
-      "items": 3,
-      "ms": 5169,
+      "items": 4,
+      "ms": 7172,
       "nom": "L'Opinion"
     },
     "challenges": {
       "status": "ok",
-      "items": 4,
-      "ms": 5530,
+      "items": 3,
+      "ms": 7069,
       "nom": "Challenges"
     },
     "atlantico": {
       "status": "ok",
       "items": 3,
-      "ms": 5503,
+      "ms": 7179,
       "nom": "Atlantico"
     },
     "agefi": {
       "status": "ok",
       "items": 1,
-      "ms": 5122,
+      "ms": 6956,
       "nom": "L'Agefi"
     },
     "valeursactuelles": {
       "status": "ok",
       "items": 0,
-      "ms": 5149,
+      "ms": 7195,
       "nom": "Valeurs Actuelles"
     },
     "causeur": {
       "status": "ok",
-      "items": 2,
-      "ms": 5297,
+      "items": 3,
+      "ms": 7207,
       "nom": "Causeur"
     },
     "frontieres": {
       "status": "ok",
       "items": 5,
-      "ms": 5058,
+      "ms": 7117,
       "nom": "Frontières (ex-Livre Noir)"
     },
     "lincorrect": {
       "status": "ok",
       "items": 1,
-      "ms": 5457,
+      "ms": 7276,
       "nom": "L'Incorrect"
     },
     "bvoltaire": {
       "status": "ok",
       "items": 1,
-      "ms": 5645,
+      "ms": 6943,
       "nom": "Boulevard Voltaire"
     },
     "elements": {
       "status": "ok",
       "items": 0,
-      "ms": 5131,
+      "ms": 6981,
       "nom": "Éléments"
     },
     "breizhinfo": {
       "status": "ok",
-      "items": 4,
-      "ms": 4831,
+      "items": 5,
+      "ms": 6737,
       "nom": "Breizh-Info"
     },
     "rts-info": {
       "status": "ok",
       "items": 7,
-      "ms": 5368,
+      "ms": 6861,
       "nom": "RTS Info"
     },
     "letemps": {
       "status": "ok",
-      "items": 1,
-      "ms": 5477,
+      "items": 3,
+      "ms": 7022,
       "nom": "Le Temps"
     },
     "radio-canada": {
       "status": "ok",
-      "items": 5,
-      "ms": 6152,
+      "items": 4,
+      "ms": 8725,
       "nom": "Radio-Canada"
     },
     "ledevoir": {
       "status": "ok",
       "items": 3,
-      "ms": 4753,
+      "ms": 6722,
       "nom": "Le Devoir"
     },
     "jeuneafrique": {
       "status": "ok",
       "items": 0,
-      "ms": 5467,
+      "ms": 7383,
       "nom": "Jeune Afrique"
     },
     "afriquexxi": {
       "status": "ok",
       "items": 0,
-      "ms": 5430,
+      "ms": 7106,
       "nom": "Afrique XXI"
     },
     "orientlejour": {
       "status": "ok",
       "items": 1,
-      "ms": 5546,
+      "ms": 7090,
       "nom": "L'Orient-Le Jour"
     },
     "tv5monde": {
       "status": "ok",
-      "items": 3,
-      "ms": 6043,
+      "items": 1,
+      "ms": 8584,
       "nom": "TV5MONDE Info"
     },
     "rfi-afrique": {
       "status": "ok",
-      "items": 7,
-      "ms": 4796,
+      "items": 5,
+      "ms": 6834,
       "nom": "RFI Afrique"
     },
     "france24-afrique": {
       "status": "ok",
       "items": 7,
-      "ms": 4816,
+      "ms": 7147,
       "nom": "France 24 Afrique"
     },
     "lemonde-afrique": {
       "status": "ok",
       "items": 5,
-      "ms": 4909,
+      "ms": 6844,
       "nom": "Le Monde Afrique"
     },
     "lemonde-international": {
       "status": "ok",
-      "items": 7,
-      "ms": 4806,
+      "items": 4,
+      "ms": 6851,
       "nom": "Le Monde International"
     },
     "bbc-news": {
       "status": "ok",
       "items": 0,
-      "ms": 4982,
+      "ms": 7006,
       "nom": "BBC News"
     },
     "guardian": {
       "status": "error",
       "items": 0,
-      "ms": 4965,
+      "ms": 6957,
       "error": "HTTP 403",
       "nom": "The Guardian"
     },
     "nyt": {
       "status": "ok",
-      "items": 2,
-      "ms": 4857,
+      "items": 0,
+      "ms": 7026,
       "nom": "The New York Times"
     },
     "washington-post": {
       "status": "ok",
       "items": 0,
-      "ms": 6554,
+      "ms": 8934,
       "nom": "Washington Post"
     },
     "aljazeera": {
       "status": "ok",
       "items": 0,
-      "ms": 5078,
+      "ms": 7137,
       "nom": "Al Jazeera English"
     },
     "reuters": {
       "status": "ok",
-      "items": 1,
-      "ms": 5645,
+      "items": 0,
+      "ms": 7457,
       "nom": "Reuters"
     },
     "bellingcat": {
       "status": "ok",
       "items": 0,
-      "ms": 5145,
+      "ms": 7071,
       "nom": "Bellingcat"
     },
     "theintercept": {
       "status": "ok",
-      "items": 2,
-      "ms": 5062,
+      "items": 1,
+      "ms": 7234,
       "nom": "The Intercept"
     },
     "propublica": {
       "status": "ok",
       "items": 0,
-      "ms": 5199,
+      "ms": 7124,
       "nom": "ProPublica"
     },
     "occrp": {
       "status": "ok",
       "items": 0,
-      "ms": 5188,
+      "ms": 7151,
       "nom": "OCCRP"
     },
     "newhumanitarian": {
       "status": "ok",
       "items": 0,
-      "ms": 5082,
+      "ms": 7301,
       "nom": "The New Humanitarian"
     },
     "forbiddenstories": {
       "status": "ok",
       "items": 1,
-      "ms": 6475,
+      "ms": 8796,
       "nom": "Forbidden Stories"
     },
     "transparency-intl": {
       "status": "ok",
       "items": 6,
-      "ms": 6588,
+      "ms": 8913,
       "nom": "Transparency International"
     },
     "access-info": {
       "status": "ok",
       "items": 0,
-      "ms": 5650,
+      "ms": 8946,
       "nom": "Access Info Europe"
     },
     "cnn": {
       "status": "ok",
       "items": 2,
-      "ms": 5410,
+      "ms": 7292,
       "nom": "CNN"
     },
     "npr": {
       "status": "ok",
-      "items": 0,
-      "ms": 5086,
+      "items": 1,
+      "ms": 7222,
       "nom": "NPR"
     },
     "politico-eu": {
       "status": "ok",
-      "items": 2,
-      "ms": 5109,
+      "items": 1,
+      "ms": 7282,
       "nom": "Politico Europe"
     },
     "euractiv": {
       "status": "ok",
       "items": 0,
-      "ms": 6291,
+      "ms": 8661,
       "nom": "Euractiv"
     },
     "opendemocracy": {
       "status": "ok",
       "items": 3,
-      "ms": 5955,
+      "ms": 8482,
       "nom": "openDemocracy"
     },
     "theconversation": {
       "status": "ok",
       "items": 1,
-      "ms": 5471,
+      "ms": 7480,
       "nom": "The Conversation"
     },
     "icij": {
       "status": "ok",
       "items": 0,
-      "ms": 5225,
+      "ms": 7605,
       "nom": "ICIJ"
     },
     "thebureau": {
       "status": "ok",
       "items": 1,
-      "ms": 6433,
+      "ms": 8934,
       "nom": "The Bureau of Investigative Journalism"
     },
     "themarkup": {
       "status": "ok",
       "items": 1,
-      "ms": 5747,
+      "ms": 8045,
       "nom": "The Markup"
     },
     "decodeurs": {
       "status": "ok",
       "items": 7,
-      "ms": 5378,
+      "ms": 7526,
       "nom": "Les Décodeurs (Le Monde)"
     },
     "checknews": {
       "status": "ok",
       "items": 4,
-      "ms": 5733,
+      "ms": 7912,
       "nom": "CheckNews (Libération)"
     },
     "fullfact": {
       "status": "ok",
       "items": 0,
-      "ms": 5650,
+      "ms": 8048,
       "nom": "Full Fact"
     },
     "politifact": {
       "status": "ok",
       "items": 1,
-      "ms": 5940,
+      "ms": 8861,
       "nom": "PolitiFact"
     },
     "snopes": {
       "status": "ok",
-      "items": 13,
-      "ms": 5367,
+      "items": 11,
+      "ms": 7707,
       "nom": "Snopes"
     },
     "rwlp": {
       "status": "ok",
       "items": 7,
-      "ms": 8420,
+      "ms": 11244,
       "nom": "RWLP"
     },
     "liguedh": {
       "status": "ok",
       "items": 20,
-      "ms": 5708,
+      "ms": 8128,
       "nom": "Ligue des Droits Humains"
     },
     "cumuleo": {
       "status": "ok",
       "items": 0,
-      "ms": 5856,
+      "ms": 8100,
       "nom": "Cumuleo"
     },
     "transparencia-be": {
       "status": "ok",
       "items": 20,
-      "ms": 5662,
+      "ms": 7984,
       "nom": "Transparencia.be"
     },
     "attac-be": {
       "status": "ok",
       "items": 0,
-      "ms": 5582,
+      "ms": 7888,
       "nom": "Attac Wallonie-Bruxelles"
     },
     "technopolice": {
       "status": "ok",
       "items": 0,
-      "ms": 5566,
+      "ms": 7876,
       "nom": "Technopolice"
     },
     "barricade": {
       "status": "ok",
       "items": 0,
-      "ms": 5671,
+      "ms": 7961,
       "nom": "Barricade (Liège)"
     },
     "laquadrature": {
       "status": "ok",
       "items": 2,
-      "ms": 5960,
+      "ms": 8179,
       "nom": "La Quadrature du Net"
     },
     "anticor": {
       "status": "ok",
       "items": 7,
-      "ms": 6002,
+      "ms": 8170,
       "nom": "Anticor"
     },
     "yt-viktorovitch": {
       "status": "ok",
       "items": 1,
-      "ms": 5550,
+      "ms": 7709,
       "nom": "Clément Viktorovitch (YouTube)"
     },
     "yt-hygiene-mentale": {
       "status": "ok",
       "items": 1,
-      "ms": 5570,
+      "ms": 7793,
       "nom": "Hygiène Mentale (YouTube)"
     },
     "yt-thinkerview": {
       "status": "ok",
       "items": 1,
-      "ms": 5354,
+      "ms": 7769,
       "nom": "Thinkerview (YouTube)"
     },
     "yt-osons-causer": {
       "status": "ok",
       "items": 0,
-      "ms": 5810,
+      "ms": 8163,
       "nom": "Osons Causer (YouTube)"
     },
     "yt-defakator": {
       "status": "ok",
       "items": 1,
-      "ms": 5436,
+      "ms": 7805,
       "nom": "Defakator (YouTube)"
     },
     "yt-lemedia": {
       "status": "ok",
       "items": 0,
-      "ms": 5573,
+      "ms": 7712,
       "nom": "Le Média (YouTube)"
     },
     "yt-stupid-eco": {
       "status": "ok",
       "items": 0,
-      "ms": 5531,
+      "ms": 8111,
       "nom": "Stupid Economics (YouTube)"
     },
     "yt-politikon": {
       "status": "ok",
       "items": 1,
-      "ms": 5540,
+      "ms": 8135,
       "nom": "Politikon (YouTube)"
     },
     "yt-hacking-social": {
       "status": "ok",
       "items": 0,
-      "ms": 5510,
+      "ms": 7797,
       "nom": "Hacking Social (YouTube)"
     },
     "yt-heureka": {
       "status": "ok",
       "items": 0,
-      "ms": 5554,
+      "ms": 8138,
       "nom": "Heu?reka (YouTube)"
     },
     "yt-elucid": {
       "status": "ok",
       "items": 0,
-      "ms": 5589,
+      "ms": 7827,
       "nom": "Élucid (YouTube)"
     },
     "yt-datagueule": {
       "status": "ok",
       "items": 0,
-      "ms": 5532,
+      "ms": 8128,
       "nom": "DataGueule (YouTube)"
     },
     "yt-troublefait": {
       "status": "ok",
       "items": 0,
-      "ms": 5583,
+      "ms": 8147,
       "nom": "Trouble Fait (YouTube)"
     },
     "yt-blast": {
       "status": "ok",
       "items": 1,
-      "ms": 5547,
+      "ms": 7863,
       "nom": "Blast (YouTube)"
     },
     "yt-monsieur-bidouille": {
       "status": "ok",
       "items": 0,
-      "ms": 5887,
+      "ms": 8197,
       "nom": "Monsieur Bidouille (YouTube)"
     },
     "yt-canard-refractaire": {
       "status": "ok",
       "items": 1,
-      "ms": 5878,
+      "ms": 8140,
       "nom": "Le Canard Réfractaire (YouTube)"
     },
     "gn-corruption-be": {
       "status": "ok",
-      "items": 15,
-      "ms": 5869,
+      "items": 16,
+      "ms": 7994,
       "nom": "🇧🇪 Corruption · Belgique"
     },
     "gn-transparence-be": {
       "status": "ok",
       "items": 9,
-      "ms": 5707,
+      "ms": 8053,
       "nom": "🇧🇪 Transparence · Belgique"
     },
     "gn-marches-publics-be": {
       "status": "ok",
       "items": 1,
-      "ms": 5771,
+      "ms": 8150,
       "nom": "🇧🇪 Marchés publics · Belgique"
     },
     "gn-lobbying-be": {
       "status": "ok",
-      "items": 8,
-      "ms": 5590,
+      "items": 9,
+      "ms": 7961,
       "nom": "🇧🇪 Lobbying · Belgique"
     },
     "gn-justice-be": {
       "status": "ok",
       "items": 1,
-      "ms": 5598,
+      "ms": 7967,
       "nom": "🇧🇪 Justice · Belgique"
     },
     "gn-politique-be": {
       "status": "ok",
       "items": 9,
-      "ms": 5812,
+      "ms": 8042,
       "nom": "🇧🇪 Politique · Belgique"
     },
     "gn-luttes-be": {
       "status": "ok",
-      "items": 13,
-      "ms": 5675,
+      "items": 14,
+      "ms": 7984,
       "nom": "🇧🇪 Luttes sociales · Belgique"
     },
     "gn-democratie-be": {
       "status": "ok",
       "items": 8,
-      "ms": 5820,
+      "ms": 8007,
       "nom": "🇧🇪 Démocratie · Belgique"
     },
     "gn-communes-be": {
       "status": "ok",
       "items": 0,
-      "ms": 5761,
+      "ms": 8022,
       "nom": "🇧🇪 Vie communale · Belgique"
     },
     "gn-charleroi-hainaut": {
       "status": "ok",
       "items": 0,
-      "ms": 5833,
+      "ms": 8096,
       "nom": "🇧🇪 Charleroi · Hainaut"
     },
     "gn-climat-be": {
       "status": "ok",
       "items": 0,
-      "ms": 5738,
+      "ms": 8082,
       "nom": "🇧🇪 Climat & environnement · Belgique"
     },
     "gn-corruption-fr": {
       "status": "ok",
       "items": 19,
-      "ms": 5955,
+      "ms": 8209,
       "nom": "🇫🇷 Corruption · France"
     },
     "gn-transparence-fr": {
       "status": "ok",
       "items": 16,
-      "ms": 5788,
+      "ms": 7997,
       "nom": "🇫🇷 Transparence · France"
     },
     "gn-marches-publics-fr": {
       "status": "ok",
       "items": 6,
-      "ms": 5853,
+      "ms": 8057,
       "nom": "🇫🇷 Marchés publics · France"
     },
     "gn-justice-fr": {
       "status": "ok",
       "items": 4,
-      "ms": 6189,
+      "ms": 8107,
       "nom": "🇫🇷 Justice · France"
     },
     "gn-luttes-fr": {
       "status": "ok",
       "items": 17,
-      "ms": 5978,
+      "ms": 8201,
       "nom": "🇫🇷 Luttes sociales · France"
     },
     "gn-democratie-fr": {
       "status": "ok",
-      "items": 0,
-      "ms": 9396,
+      "items": 14,
+      "ms": 8179,
       "nom": "🇫🇷 Démocratie · France"
     },
     "gn-corruption-int": {
       "status": "ok",
       "items": 19,
-      "ms": 5775,
+      "ms": 8184,
       "nom": "🌍 Corruption · International"
     },
     "gn-transparence-int": {
       "status": "ok",
       "items": 14,
-      "ms": 5746,
+      "ms": 8011,
       "nom": "🌍 Transparence · International"
     },
     "gn-democratie-int": {
       "status": "ok",
-      "items": 14,
-      "ms": 5886,
+      "items": 13,
+      "ms": 8064,
       "nom": "🌍 Démocratie · International"
     },
     "gn-luttes-int": {
       "status": "ok",
       "items": 13,
-      "ms": 5899,
+      "ms": 8071,
       "nom": "🌍 Luttes sociales · International"
     }
   }
